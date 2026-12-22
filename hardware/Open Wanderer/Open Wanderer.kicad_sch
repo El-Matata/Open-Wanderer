@@ -11,6 +11,176 @@
 		(company "EL MATATA")
 	)
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 177.8 106.68) (xy 203.2 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c594601-91ef-4648-99a3-7be1bc0e74eb")
+	)
+	(wire
+		(pts
+			(xy 177.8 99.06) (xy 203.2 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f3e2d0d-86b9-4b30-9e18-19df71e18610")
+	)
+	(wire
+		(pts
+			(xy 177.8 93.98) (xy 203.2 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c668f18-1ad9-4e60-a1aa-6dce8037e96f")
+	)
+	(wire
+		(pts
+			(xy 177.8 101.6) (xy 203.2 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f61a5f7-43a6-4099-b81c-3f484cafe454")
+	)
+	(wire
+		(pts
+			(xy 177.8 104.14) (xy 203.2 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c97e48b-3b15-4bfa-9b69-86a90b78ace9")
+	)
+	(wire
+		(pts
+			(xy 177.8 63.5) (xy 203.2 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f44fd6f-5fa1-4e44-99da-d5ef8a11ac5a")
+	)
+	(wire
+		(pts
+			(xy 177.8 109.22) (xy 203.2 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fd30058-99ec-4cc6-8e80-1bc2a28a63ec")
+	)
+	(wire
+		(pts
+			(xy 177.8 71.12) (xy 203.2 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8106ac88-3105-4aa3-9d36-9d8ab0e5306a")
+	)
+	(wire
+		(pts
+			(xy 101.6 55.88) (xy 127 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bc7dae1-cd39-487c-8c7e-8a745bd4609b")
+	)
+	(wire
+		(pts
+			(xy 177.8 58.42) (xy 203.2 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6bf41ee-bb3d-4ec0-a949-ee57675316ca")
+	)
+	(wire
+		(pts
+			(xy 177.8 111.76) (xy 203.2 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a72e0169-2ca2-41c6-bef3-72021e944c6e")
+	)
+	(wire
+		(pts
+			(xy 101.6 58.42) (xy 127 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad0d20b1-29ac-4794-8422-2a8d6ac17512")
+	)
+	(wire
+		(pts
+			(xy 177.8 96.52) (xy 203.2 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7cee099-958f-4fda-8f95-bb115f02370a")
+	)
+	(wire
+		(pts
+			(xy 177.8 60.96) (xy 203.2 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e135a018-c2f7-42d8-acfd-c29d822c1ada")
+	)
+	(wire
+		(pts
+			(xy 177.8 68.58) (xy 203.2 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2803987-ea7d-4ad7-811e-c72b3dbc0a98")
+	)
+	(wire
+		(pts
+			(xy 177.8 66.04) (xy 203.2 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f73aec33-98c7-4c02-bd16-0d2a6d2f75ce")
+	)
+	(wire
+		(pts
+			(xy 177.8 55.88) (xy 203.2 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff6426c9-13c4-452e-86f9-c3d6d01fea24")
+	)
 	(sheet
 		(at 76.2 50.8)
 		(size 25.4 12.7)
@@ -47,6 +217,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "USB_D-" bidirectional
+			(at 101.6 55.88 0)
+			(uuid "c8c360f3-7495-4186-b064-fd67e68b7be6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_D+" bidirectional
+			(at 101.6 58.42 0)
+			(uuid "5382fba0-c518-44dd-809c-9caa11278aec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -95,6 +285,176 @@
 				(justify left top)
 			)
 		)
+		(pin "USB_D-" bidirectional
+			(at 127 55.88 180)
+			(uuid "eda3126f-e1d0-4311-ba27-621239be1043")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_D+" bidirectional
+			(at 127 58.42 180)
+			(uuid "cda518e2-c021-48d3-8b8b-5ab353f6e443")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_NSS" output
+			(at 177.8 55.88 0)
+			(uuid "25b32153-4550-41fd-8dff-f583778d41fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LORA_SCK" output
+			(at 177.8 58.42 0)
+			(uuid "912584f3-bc34-4cdc-80f0-c1860c5bcd34")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LORA_MISO" input
+			(at 177.8 60.96 0)
+			(uuid "b4894532-a2bd-4c0a-b1a2-03fdcebf7969")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LORA_MOSI" output
+			(at 177.8 63.5 0)
+			(uuid "0d925953-eef8-45d1-af8a-a3373056160d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LORA_NRST" output
+			(at 177.8 66.04 0)
+			(uuid "8c319415-24ae-4ba9-8921-5b7d00e5eb00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LORA_BUSY" input
+			(at 177.8 68.58 0)
+			(uuid "a9192724-b9b3-4ca2-bc39-600d0adaa1fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LORA_DIO1" input
+			(at 177.8 71.12 0)
+			(uuid "bc15afbf-3185-4897-b49a-702e2355672c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DISPLAY_SCK" output
+			(at 177.8 93.98 0)
+			(uuid "06100a4d-5538-4c81-8fc9-b7bedb46f90e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DISPLAY_MISO" input
+			(at 177.8 96.52 0)
+			(uuid "f03748d8-6752-4b6e-b935-0774dce3e409")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DISPLAY_MOSI" output
+			(at 177.8 99.06 0)
+			(uuid "73dcdcdc-11a8-42f4-a7ac-5d1b65eef55a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TFT_CS" output
+			(at 177.8 101.6 0)
+			(uuid "e8738b11-9f7b-46b4-94b2-16d0987ebf11")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TFT_RST" output
+			(at 177.8 104.14 0)
+			(uuid "f49ea021-4698-47fa-b746-0f871706811f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TFT_DC" output
+			(at 177.8 106.68 0)
+			(uuid "8f277491-3836-440f-97c0-121739d61564")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD_CS" output
+			(at 177.8 109.22 0)
+			(uuid "e9554fb5-fe58-42a1-bef7-c2e3f6045071")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TFT_LITE" output
+			(at 177.8 111.76 0)
+			(uuid "3ea257be-9791-41a1-b855-836ccdd4da11")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "Open Wanderer"
 				(path "/0b822ad2-8719-4cf8-b5f6-ec7440b0dc6a"
@@ -139,6 +499,76 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "LORA_NSS" input
+			(at 203.2 55.88 180)
+			(uuid "de12d081-a7ba-4d4a-bbd1-0cdf45c63e07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_SCK" input
+			(at 203.2 58.42 180)
+			(uuid "8540c332-6fd4-4a4b-8795-c916ed6fee84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_MISO" output
+			(at 203.2 60.96 180)
+			(uuid "b71d8aba-62e3-4d89-a4bc-0d5bdfb1ab7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_MOSI" input
+			(at 203.2 63.5 180)
+			(uuid "7d5aacec-11c4-4f38-9b18-333b89160938")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_NRST" input
+			(at 203.2 66.04 180)
+			(uuid "b1534d1c-e402-4cd7-bf0a-fc97e4a8d0a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_BUSY" output
+			(at 203.2 68.58 180)
+			(uuid "dcb12c7c-8526-43f1-ad3d-dea6b6d5dca9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LORA_DIO1" output
+			(at 203.2 71.12 180)
+			(uuid "8f462082-ecb5-4661-bfa6-4e70cf11e522")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -231,6 +661,86 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "DISPLAY_SCK" input
+			(at 203.2 93.98 180)
+			(uuid "927b2d4f-8114-429c-8c8e-e67c4b48bf9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DISPLAY_MISO" output
+			(at 203.2 96.52 180)
+			(uuid "d85c7de7-22a0-4c2b-ae58-f4f8be4e4a54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DISPLAY_MOSI" input
+			(at 203.2 99.06 180)
+			(uuid "2fbc6945-4021-4079-ab91-2e29f1e26c33")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TFT_CS" input
+			(at 203.2 101.6 180)
+			(uuid "a7496ef7-351a-445b-ad09-4c8d1e2af9bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TFT_RST" input
+			(at 203.2 104.14 180)
+			(uuid "af48f3c2-34d6-4844-ac0a-a6c286b99200")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TFT_DC" input
+			(at 203.2 106.68 180)
+			(uuid "211a8f72-2fc1-4624-b0f1-345740e6508e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD_CS" input
+			(at 203.2 109.22 180)
+			(uuid "c7603cb8-94ff-4db4-af41-3e4ad7a2bf81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TFT_LITE" input
+			(at 203.2 111.76 180)
+			(uuid "6d4f2ae3-4ad8-4037-8948-eb9d206274a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
