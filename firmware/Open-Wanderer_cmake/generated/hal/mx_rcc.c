@@ -112,10 +112,6 @@ system_status_t mx_rcc_peripherals_clock_config(void)
     SPI3
   */
 
-  /* Peripherals using PCLK2 (144 MHz):
-    SPI1
-  */
-
   /* Peripherals using PCLK3 (144 MHz):
     LPTIM1
   */
@@ -125,6 +121,14 @@ system_status_t mx_rcc_peripherals_clock_config(void)
     CRS
   */
   if (HAL_RCC_HSIDIV3_Enable() != HAL_OK)
+  {
+    return SYSTEM_CLOCK_ERROR;
+  }
+
+  /* Peripherals using HSIK (28.8 MHz):
+    SPI1
+  */
+  if (HAL_RCC_HSIK_Enable(HAL_RCC_HSIK_DIV5) != HAL_OK)
   {
     return SYSTEM_CLOCK_ERROR;
   }

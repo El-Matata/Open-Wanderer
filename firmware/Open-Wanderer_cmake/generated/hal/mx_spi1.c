@@ -40,7 +40,7 @@ hal_spi_handle_t *mx_spi1_init(void)
 
   HAL_RCC_SPI1_EnableClock();
 
-  if (HAL_RCC_SPI1_SetKernelClkSource(HAL_RCC_SPI1_CLK_SRC_PCLK2) != HAL_OK)
+  if (HAL_RCC_SPI1_SetKernelClkSource(HAL_RCC_SPI1_CLK_SRC_HSIK) != HAL_OK)
   {
     return NULL;
   }
@@ -55,6 +55,11 @@ hal_spi_handle_t *mx_spi1_init(void)
   spi_config.nss_pin_management = HAL_SPI_NSS_PIN_MGMT_INTERNAL;
 
   if (HAL_SPI_SetConfig(&hSPI1, &spi_config) != HAL_OK)
+  {
+    return NULL;
+  }
+
+  if (HAL_SPI_MASTER_EnableKeepIOState(&hSPI1) != HAL_OK)
   {
     return NULL;
   }

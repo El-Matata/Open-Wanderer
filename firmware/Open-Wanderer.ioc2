@@ -127,9 +127,9 @@
     },
     {
       "id": "SPI1_Clock_Source",
-      "value": "APB2_Peripheral_Clock_inputid",
+      "value": "HSIK_inputid",
       "isLocked": false,
-      "outFrequency": 144000000
+      "outFrequency": 28800000
     },
     {
       "id": "SPI2_Clock_Source",
@@ -145,9 +145,9 @@
     },
     {
       "id": "SPI1_Input_Clock",
-      "value": 144000000,
+      "value": 28800000,
       "isLocked": false,
-      "outFrequency": 144000000
+      "outFrequency": 28800000
     },
     {
       "id": "SPI2_Input_Clock",
@@ -181,9 +181,9 @@
     },
     {
       "id": "HSIK",
-      "value": 1,
+      "value": "5",
       "isLocked": false,
-      "outFrequency": 144000000
+      "outFrequency": 28800000
     },
     {
       "id": "System_Clock_Source",
@@ -4569,10 +4569,10 @@ solution:
                 "timing": {
                   "clock_polarity": "LOW",
                   "clock_phase": 1,
-                  "baud_rate": "72 MBits/s",
+                  "baud_rate": "14.4 MBits/s",
                   "baud_rate_prescaler": 2,
-                  "clock_source": "APB2_Peripheral_Clock",
-                  "clock_source_frequency": "144 MHz"
+                  "clock_source": "HSIK",
+                  "clock_source_frequency": "28.8 MHz"
                 },
                 "first_bit": "MSB_FIRST",
                 "nss_pin_management": "INTERNAL"
@@ -4583,7 +4583,7 @@ solution:
                 "spi_io_configuration": {
                   "enable_mosi_miso_swap": false,
                   "lock_io_config": false,
-                  "enable_master_keep_io_state": false
+                  "enable_master_keep_io_state": true
                 },
                 "enable_crc": false,
                 "enable_delay_read_data_sampling": false,

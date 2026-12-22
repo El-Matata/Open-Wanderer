@@ -57,3 +57,4 @@ compile_commands.json
 
 build/
 firmware.bin
+docs/open-items.md
