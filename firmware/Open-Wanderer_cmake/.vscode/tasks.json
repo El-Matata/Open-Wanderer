@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Flash (J-Link)",
+      "type": "shell",
+      "command": "JLinkExe",
+      "args": ["-device", "STM32C552KE", "-if", "SWD", "-speed", "4000",
+               "-autoconnect", "1", "-ExitOnError", "1",
+               "-CommandFile", "flash.jlink"],
+      "problemMatcher": []
+    }
+  ]
+}
