@@ -41,3 +41,15 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# Keep generated firmware files, calculation exports and released fab files
+!firmware/**
+!calculations/**
+!hardware/fabrication/**
+
+# Firmware build output and temporary files
+firmware/**/*_cmake/build/
+compile_commands.json
+.cache/
+*_bckp
+.~lock.*
