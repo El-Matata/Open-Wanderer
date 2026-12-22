@@ -650,6 +650,225 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "MCL_Regulator_Switching:TPS564242DRLR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.62 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TPS564242DRLR"
+				(at -2.54 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps564242.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "4A Synchronous Step-Down Voltage Regulator, 1.2MHz, Eco-mode, Adjustable Output Voltage, 3-16V Input Voltage, 0.6-7V Output Voltage, SOT-563"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TPS564242DRLR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "step-down dcdc buck switching regulator TI"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?563*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS564242DRLR_0_1"
+				(rectangle
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS564242DRLR_1_1"
+				(pin power_in line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 -10.16 90)
+					(length 2.54)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 10.16 -5.08 180)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -1160,18 +1379,6 @@
 		)
 	)
 	(rectangle
-		(start 140.97 80.01)
-		(end 158.75 97.79)
-		(stroke
-			(width 0)
-			(type dash_dot)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "a5892dad-5b9d-4c1d-9c8c-9be27210393a")
-	)
-	(rectangle
 		(start 35.56 55.88)
 		(end 264.16 132.08)
 		(stroke
@@ -1182,49 +1389,6 @@
 			(type none)
 		)
 		(uuid "b0fb03d8-8fb1-483a-817f-0bb5e75f73e8")
-	)
-	(text "5  EN"
-		(exclude_from_sim no)
-		(at 142.24 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "05034de2-fee0-41e6-b024-a43ae764c5a3")
-	)
-	(text "GND 3   4 AGND"
-		(exclude_from_sim no)
-		(at 149.86 96.52 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-		)
-		(uuid "09f5d020-551b-49b8-a1fc-f5625fe9292b")
-	)
-	(text "FB  6"
-		(exclude_from_sim no)
-		(at 157.48 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "11313ba1-6f3d-41bc-a353-20e72b7bc37a")
-	)
-	(text "SW  2"
-		(exclude_from_sim no)
-		(at 157.48 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "175ce5b5-0cb4-4d4d-8c70-6b2709b108de")
 	)
 	(text "3.3 V SUPPLY (USB 5 V TO 3.3 V, DC-DC)"
 		(exclude_from_sim no)
@@ -1260,16 +1424,6 @@
 		)
 		(uuid "57bd2208-fc77-4643-88e7-2a1be7c93bca")
 	)
-	(text "RESERVED: TPS564242DRLR\nNo symbol in the library yet."
-		(exclude_from_sim no)
-		(at 149.86 74.93 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "6f2f66f1-3b9d-4090-bacd-3e5a539c4468")
-	)
 	(text "PCB: keep the SW trace short and wide, and FB small and away from SW and L1."
 		(exclude_from_sim no)
 		(at 38.1 125.73 0)
@@ -1291,17 +1445,6 @@
 			(justify left top)
 		)
 		(uuid "c18fba95-4fa3-4159-9bc9-50243092eb82")
-	)
-	(text "1  VIN"
-		(exclude_from_sim no)
-		(at 142.24 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dd85e5f8-c7aa-43e5-9852-ce94dde2d72f")
 	)
 	(junction
 		(at 86.36 83.82)
@@ -1670,7 +1813,7 @@
 		(uuid "eece8732-200d-4288-9860-b3090665e5c2")
 	)
 	(label "SW"
-		(at 160.02 83.82 0)
+		(at 161.29 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1680,17 +1823,17 @@
 		(uuid "5b6cabc0-4329-4da2-bebc-dc9427298cb7")
 	)
 	(label "EN"
-		(at 139.7 93.98 180)
+		(at 133.35 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "813b147e-f19d-49d4-87e8-dabbe5d63b9f")
 	)
 	(label "FB"
-		(at 160.02 93.98 0)
+		(at 161.29 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2498,7 +2641,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MCL_Inductor_SMD:L_Eaton_DR74"
 			(at 172.72 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -3228,6 +3371,110 @@
 			(project "Open Wanderer"
 				(path "/0b822ad2-8719-4cf8-b5f6-ec7440b0dc6a/ba44af07-cc27-4440-b7fa-6d62e73d9110"
 					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MCL_Regulator_Switching:TPS564242DRLR")
+		(at 149.86 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae20d86b-e634-4387-b599-3e5c7fceba16")
+		(property "Reference" "U4"
+			(at 142.24 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPS564242DRLR"
+			(at 147.32 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
+			(at 149.86 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps564242.pdf"
+			(at 149.86 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4A Synchronous Step-Down Voltage Regulator, 1.2MHz, Eco-mode, Adjustable Output Voltage, 3-16V Input Voltage, 0.6-7V Output Voltage, SOT-563"
+			(at 149.86 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS564242DRLR"
+			(at 149.86 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f43f8c8d-9277-4bc9-9955-f9d1bd370b9a")
+		)
+		(pin "2"
+			(uuid "856176d0-4bb9-4f35-85d8-f974b7d356ae")
+		)
+		(pin "3"
+			(uuid "a067f4b9-675f-4574-b2ff-06595cffa3cd")
+		)
+		(pin "4"
+			(uuid "2ca2b1d2-3cd3-4807-a98f-6dcf3133dccc")
+		)
+		(pin "5"
+			(uuid "2f1e9ad7-5488-4682-a633-8281ede52384")
+		)
+		(pin "6"
+			(uuid "19e9a055-bd36-4afe-b1fc-f57b28dc2e7e")
+		)
+		(instances
+			(project "Open Wanderer"
+				(path "/0b822ad2-8719-4cf8-b5f6-ec7440b0dc6a/ba44af07-cc27-4440-b7fa-6d62e73d9110"
+					(reference "U4")
 					(unit 1)
 				)
 			)
