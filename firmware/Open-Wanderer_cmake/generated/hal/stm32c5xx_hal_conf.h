@@ -275,7 +275,7 @@ extern "C" {
   * @{
   */
 /* ########################## HAL_DMA Config #################################### */
-#define USE_HAL_DMA_MODULE                      0U
+#define USE_HAL_DMA_MODULE                      1U
 /* Enable the gating of the peripheral clock in the HAL_DMA_Init. */
 #define USE_HAL_DMA_CLK_ENABLE_MODEL            HAL_CLK_ENABLE_NO
 /* Enable the user data function in the HAL DMA. */
@@ -556,7 +556,7 @@ extern "C" {
   * @{
   */
 /* ########################## HAL_PCD Config #################################### */
-#define USE_HAL_PCD_MODULE                      0U
+#define USE_HAL_PCD_MODULE                      1U
 /* Enable register callback in the HAL PCD. */
 #define USE_HAL_PCD_REGISTER_CALLBACKS          0U
 /* Enable the user data function in the HAL PCD. */
@@ -755,7 +755,7 @@ extern "C" {
   * @{
   */
 /* ########################## HAL_TIM Config #################################### */
-#define USE_HAL_TIM_MODULE                      0U
+#define USE_HAL_TIM_MODULE                      1U
 /* Enable the gating of the peripheral clock in the HAL_TIM_Init. */
 #define USE_HAL_TIM_CLK_ENABLE_MODEL            HAL_CLK_ENABLE_NO
 /* Enable register callback in the HAL TIM. */
