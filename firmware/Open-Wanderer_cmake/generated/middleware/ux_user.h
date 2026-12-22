@@ -140,7 +140,7 @@ extern "C" {
 #define UX_DEVICE_SIDE_ONLY
 
 /* This is the ThreadX priority value for the device controller thread.  */
-/* #define UX_THREAD_PRIORITY_DCD 20 */
+#define UX_THREAD_PRIORITY_DCD 20
 
 /* Works if ux_device_initialize_framework_scan_disable is defined.
    This value represents max number of endpoints (except EP0) activated at the same time.

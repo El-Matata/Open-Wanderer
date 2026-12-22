@@ -30,6 +30,7 @@ extern "C" {
 #include "mx_cortex_debug.h"
 #include "mx_cortex_mpu.h"
 #include "mx_cortex_nvic.h"
+#include "mx_crs.h"
 #include "mx_icache.h"
 #include "mx_usb_drd_fs.h"
 #include "mx_rcc.h"
@@ -57,6 +58,12 @@ extern "C" {
     Cortex_NVIC: No software label has been defined for this peripheral instance
       in the STM32CubeMX2 configuration panel.
       As a result, no aliases are generated for mx_cortex_nvic_init
+    ************************************************************* */
+
+  /* *************************************************************
+    CRS: No software label has been defined for this peripheral instance
+      in the STM32CubeMX2 configuration panel.
+      As a result, no aliases are generated for mx_crs_init
     ************************************************************* */
 
   /* *************************************************************
@@ -112,6 +119,12 @@ extern "C" {
     ************************************************************* */
 
   /* *************************************************************
+    CRS: No software label has been defined for this peripheral instance
+      in the STM32CubeMX2 configuration panel.
+      As a result, no aliases are generated for mx_crs_deinit
+    ************************************************************* */
+
+  /* *************************************************************
     ICACHE: No software label has been defined for this peripheral instance
       in the STM32CubeMX2 configuration panel.
       As a result, no aliases are generated for mx_icache_deinit
@@ -144,6 +157,12 @@ extern "C" {
 /* ########################################################### */
 
 /* ########### Aliases to get HAL handle functions ########### */
+
+  /* *************************************************************
+    CRS: No software label has been defined for this peripheral instance
+      in the STM32CubeMX2 configuration panel.
+      As a result, no aliases are generated for mx_crs_gethandle
+    ************************************************************* */
 
   /* *************************************************************
     ICACHE: No software label has been defined for this peripheral instance

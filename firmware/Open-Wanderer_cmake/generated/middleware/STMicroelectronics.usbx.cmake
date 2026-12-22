@@ -86,7 +86,7 @@ message(DEBUG "CMSIS condition generated_STMicroelectronics.usbx.0.0.1_Use_DFU_D
 
 # condition: generated_STMicroelectronics.usbx.0.0.1:Use Device Controllers
 # description: 
-set(generated_STMicroelectronics.usbx.0.0.1_Use_Device_Controllers "1")
+set(generated_STMicroelectronics.usbx.0.0.1_Use_Device_Controllers "$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:USBX Controllers Driver#.*Csub:Device(#.*|$)>,>>")
 message(DEBUG "CMSIS condition generated_STMicroelectronics.usbx.0.0.1_Use_Device_Controllers enabled")
 
 
@@ -242,7 +242,7 @@ message(DEBUG "CMSIS condition generated_STMicroelectronics.usbx.0.0.1_Use_dpump
 
 # condition: generated_STMicroelectronics.usbx.0.0.1:usbx core condition
 # description: 
-set(generated_STMicroelectronics.usbx.0.0.1_usbx_core_condition "$<AND:$<NOT:$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:USBX#.*Csub:No_OS(#.*|$)>,>>>,$<AND:$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:USBX Core#.*Csub:Device(#.*|$)>,>>,$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:USBX Device Descriptors Driver#.*Csub:Device(#.*|$)>,>>,$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:STM32CubeMX2 Codegen#.*Csub:Device_Core(#.*|$)>,>>>,$<AND:$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:USBX Device Class#.*Csub:CDC ACM(#.*|$)>,>>,$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:STM32CubeMX2 Codegen#.*Csub:CDC_ACM_Device_Class(#.*|$)>,>>>,$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:USBX Core#.*Csub:Common(#.*|$)>,>>>")
+set(generated_STMicroelectronics.usbx.0.0.1_usbx_core_condition "$<AND:$<NOT:$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:USBX#.*Csub:No_OS(#.*|$)>,>>>,$<AND:$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:USBX Core#.*Csub:Device(#.*|$)>,>>,$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:USBX Device Descriptors Driver#.*Csub:Device(#.*|$)>,>>,$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:STM32CubeMX2 Codegen#.*Csub:Device_Core(#.*|$)>,>>>,$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:USBX Controllers Driver#.*Csub:Device(#.*|$)>,>>,$<AND:$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:USBX Device Class#.*Csub:CDC ACM(#.*|$)>,>>,$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:STM32CubeMX2 Codegen#.*Csub:CDC_ACM_Device_Class(#.*|$)>,>>>,$<NOT:$<STREQUAL:$<FILTER:${CMSIS_COMPONENTS_LIST},INCLUDE,.*Cclass:USB#.*Cgroup:USBX Core#.*Csub:Common(#.*|$)>,>>>")
 message(DEBUG "CMSIS condition generated_STMicroelectronics.usbx.0.0.1_usbx_core_condition enabled")
 
 

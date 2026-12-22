@@ -16,6 +16,10 @@
   */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include "mx_usbx_app.h"
+#include "mx_freertos_app.h"
+
+void vcom_start(void);
 
 /* Private typedef -----------------------------------------------------------*/
 /* Private define ------------------------------------------------------------*/
@@ -43,7 +47,13 @@ int main(void)
     /*
       * You can start your application code here
       */
-    while (1) {}
+    if (app_usbx_init() != UX_SUCCESS) { while (1) {} }
+    if (app_synctasks_init() != 0)     { while (1) {} }
+    vcom_start();
+
+    vTaskStartScheduler();
+
+    while (1) {}   /* only reached if the heap is too small */
   }
 } /* end main */
 

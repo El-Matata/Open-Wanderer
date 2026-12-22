@@ -19,6 +19,8 @@
 #include "mx_usbx_device_cdc_acm.h"
 /* Private typedef -----------------------------------------------------------*/
 /* Private define ------------------------------------------------------------*/
+void vcom_open(void *inst);
+void vcom_close(void);
 /* Private macro -------------------------------------------------------------*/
 /* Private variables ---------------------------------------------------------*/
 /* Private function prototypes -----------------------------------------------*/
@@ -59,5 +61,18 @@ VOID usbd_cdc_acm_ParameterChange(VOID *cdc_acm_instance)
 {
   UX_PARAMETER_NOT_USED(cdc_acm_instance);
 
+  return;
+}
+
+VOID usbd_cdc_acm_activate(VOID *cdc_acm_instance)
+{
+  vcom_open(cdc_acm_instance);      /* replaces UX_PARAMETER_NOT_USED(...) */
+  return;
+}
+
+VOID usbd_cdc_acm_deactivate(VOID *cdc_acm_instance)
+{
+  UX_PARAMETER_NOT_USED(cdc_acm_instance);
+  vcom_close();
   return;
 }

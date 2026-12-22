@@ -78,6 +78,7 @@
       <require Cclass="USB" Cgroup="STM32CubeMX2 Codegen" Csub="Device_Core"/>
     </condition>
     <condition id="Use Device Controllers">
+      <require Cclass="USB" Cgroup="USBX Controllers Driver" Csub="Device"/>
     </condition>
     <condition id="Use HID Device Class">
     </condition>

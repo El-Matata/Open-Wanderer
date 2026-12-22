@@ -1,7 +1,7 @@
 {
   "disclaimer": "Do not modify this file as it is used by STM32CubeMX2 to determine what and how to update your project with new configuration",
   "version": "1.0.0",
-  "timestamp": "2026-12-22T04:04:55.834Z",
+  "timestamp": "2026-12-22T04:10:34.902Z",
   "files": [
     {
       "fileGroup": "project_file",
@@ -47,7 +47,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "d7692e06fd4182d9da10a92ba17649e5d9fd28cc505b4e6d5e79244eb01948f3"
+        "digest": "4d750a209b84ddd312cd9f5c5cee71f4ee7197f35c57a3406fb9607bdd5796f0"
       },
       "file": "cmake/components.cmake"
     },
@@ -63,7 +63,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "7cdf59cda68656148eb4e498455edbf4955d013486f18bc8d07dc0874cb6bc67"
+        "digest": "c1a62e3a95d012c1583425e9e711490134a43f2def1f864b77c57a0a674c28ed"
       },
       "file": "cmake/flags.cmake"
     },
@@ -191,7 +191,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "c38367f79b2ca2bdb25126105b493975af33a9050c698c443eaa063833fca847"
+        "digest": "0eb89b708f7136da382a5e1da43690ae4211d9d1472878e8605d0d561d7af579"
       },
       "file": "generated/hal/STM32_HAL_Driver_codegen.cmake"
     },
@@ -199,7 +199,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "024942154c529e1bbc6910ca662afe8e5b6fefb6edcb4ceaee4361978710b065"
+        "digest": "ff9697bb7a626e6efa1155278c5e8d9f796f7b0d85be25ed9ffc55c0a5cb3e91"
       },
       "file": "generated/hal/STM32_HAL_Driver_codegen.gpdsc"
     },
@@ -255,6 +255,22 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
+        "digest": "f380c7b5a4b47460c8c0fba701b5a5dc58330a68ad73a1f24789e9ad72b67711"
+      },
+      "file": "generated/hal/mx_crs.c"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "ec1395367d96e43e722280fcd4052bb45a09880308e6976480d5d10bd65a3ea7"
+      },
+      "file": "generated/hal/mx_crs.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
         "digest": "2b1985fcb767187ef1ef4646c1ceb1841db19ab6d54841c910e6244653bc1d04"
       },
       "file": "generated/hal/mx_def.h"
@@ -263,7 +279,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "c7e9726870ef830b621583d982e1ba281baa177d53fa07f0c55bf1fc33181154"
+        "digest": "823c595ae327fe928e773955b4f27d9088d047867e9cfde3bbaee3cbd4b1c095"
       },
       "file": "generated/hal/mx_hal_def.h"
     },
@@ -287,7 +303,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "c0afcbbc23db9eb3bc92df24b64103016c176cc582a5f6322f86168a542bb31e"
+        "digest": "67e8c4ccdc47d5b5746e3af217aac470bff7b13c804b256ba832451721130daf"
       },
       "file": "generated/hal/mx_rcc.c"
     },
@@ -311,7 +327,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "09f21cbe49f9e4186a3b7a4ab2cd103ce516b6563707073ddb69525d1441f39a"
+        "digest": "a2cf8ebeac85c84b6a890d0af2a94911aa059b8ed13b2bfdd2d4768e2cf1a1a0"
       },
       "file": "generated/hal/mx_system.c"
     },
@@ -383,7 +399,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "39377440a8efc08ed7a88de1e278c97909cd9cc6bf969b0047b545e01c07cac0"
+        "digest": "4259b473000c0e8a93d9375063efdb757bc36168d7bcc4153ed7cf8106ee99d1"
       },
       "file": "generated/hal/stm32c5xx_hal_conf.h"
     },
@@ -431,7 +447,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "b9341cc577ff0081944e1f092fa44c86693bb6fd23afac37c3b19b54a6a0231e"
+        "digest": "41a7279a5bf8eb96b5df592921dd22ede4a6e0f97796f9dc6fad08a7177d84a4"
       },
       "file": "generated/middleware/STMicroelectronics.usbx.cmake"
     },
@@ -439,7 +455,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "195576de0eb91cd53846537464b94cf90b6ad464701c426de0d6fa39cf792bb7"
+        "digest": "7575064fd1f903ed5becae1146ad9434b67ced8949987029dd648574135a709e"
       },
       "file": "generated/middleware/STMicroelectronics.usbx.gpdsc"
     },
@@ -487,7 +503,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "bab51eac2a9ada154fca4499bf6dde40609bd19cdb000a0dfb4cf14ef5faa0c8"
+        "digest": "96020e9cb1223765cf1963c36d251e4c94e5c1e55f61d15c32f2424841154500"
       },
       "file": "generated/middleware/mx_usbx_device.c"
     },
@@ -535,7 +551,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "13db2f56a571c9ed1e07f3c534a26816023812cf7973c53496dfd8ce94e22a8c"
+        "digest": "e30811e9868822d0db842b33459e38e0707ceba92a505eb6434748a85e8a3f38"
       },
       "file": "generated/middleware/ux_user.h"
     },

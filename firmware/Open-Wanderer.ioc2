@@ -586,6 +586,16 @@
       "name": "CDC_ACM_Device_Class",
       "value": true,
       "originator": "ffebc6ac-4a74-41e5-8cfc-5fea1a631692"
+    },
+    "device_controllers_enable": {
+      "name": "device_controllers_enable",
+      "value": true,
+      "originator": "ffebc6ac-4a74-41e5-8cfc-5fea1a631692"
+    },
+    "HAL_CRS_PROJECT_USE_HAL": {
+      "name": "HAL_CRS_PROJECT_USE_HAL",
+      "value": 1,
+      "originator": "sw-config-semaphore"
     }
   }
 }"""
@@ -1449,6 +1459,10 @@ solution:
     "TIM6": {
       "driverConfigurationId": "60ac300f-3bf7-4b2f-8275-f2496fdc87be",
       "driverId": "STMicroelectronics::Device:STM32CubeMX2 Config:TIM"
+    },
+    "CRS": {
+      "driverConfigurationId": "ae83dcdb-e273-43d2-8668-040b8b2823f4",
+      "driverId": "STMicroelectronics::Device:STM32CubeMX2 Config:CRS"
     }
   }
 }"""
@@ -1880,6 +1894,38 @@ solution:
         "id": "e2898934-3260-470b-bfae-3e4f559e4634",
         "componentDescriptionId": "STMicroelectronics.usbx.2.3.0$STMicroelectronics::USB:USBX Device Descriptors Driver:Device@2.2.0#Use Device Core",
         "label": "USBX Device Descriptors Driver:Device",
+        "expanded": true,
+        "userAdded": false
+      },
+      {
+        "$type": "http://st.com/schema/sw-composer#//MultiInstanceSWComponent",
+        "id": "2e274143-d116-4ba5-a716-9e8e2e01e349",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32CubeMX2 Config:CRS@2.2.0#HAL CORE Init GPIO and CRS",
+        "label": "STM32CubeMX2 Config:CRS",
+        "expanded": true,
+        "userAdded": true
+      },
+      {
+        "$type": "http://st.com/schema/sw-composer#//SWComponent",
+        "id": "9665c86a-412c-4865-b641-37b22b91922d",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32 HAL:CRS@2.0.1#HAL CRS",
+        "label": "STM32 HAL:CRS",
+        "expanded": true,
+        "userAdded": false
+      },
+      {
+        "$type": "http://st.com/schema/sw-composer#//SWComponent",
+        "id": "264843e9-05f5-416c-a07a-57dc3f9fbe72",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32 LL:CRS@2.1.0#LL",
+        "label": "STM32 LL:CRS",
+        "expanded": true,
+        "userAdded": false
+      },
+      {
+        "$type": "http://st.com/schema/sw-composer#//SWComponent",
+        "id": "e8d48a1e-9523-4f5a-8f18-673110ba0c15",
+        "componentDescriptionId": "STMicroelectronics.usbx.2.3.0$STMicroelectronics::USB:USBX Controllers Driver:Device@6.5.2#Use Device Controllers",
+        "label": "USBX Controllers Driver:Device",
         "expanded": true,
         "userAdded": false
       }
@@ -2577,6 +2623,17 @@ solution:
                   "mode": "",
                   "name": "mx_tim6_init",
                   "peripheral": "TIM"
+                },
+                {
+                  "_foreignKey": "CRS",
+                  "_rank": 4,
+                  "callable": true,
+                  "generated": true,
+                  "hw_instance": "CRS",
+                  "layer": "HAL",
+                  "mode": "",
+                  "name": "mx_crs_init",
+                  "peripheral": "CRS"
                 }
               ],
               "code_generation": {
@@ -2910,7 +2967,7 @@ solution:
               },
               "interfaces": {
                 "logical_interface": {
-                  "device_controllers_enable": false,
+                  "device_controllers_enable": true,
                   "device_controllers": {
                     "ux_thread_priority_dcd": 20
                   },
@@ -2929,7 +2986,8 @@ solution:
                 "resources_allocation": {
                   "select_the_device_instance": {
                     "bindingId": "464751d9-7ab8-4afa-b874-2c8e9d48370c",
-                    "bindingType": "bind.peripheral.config"
+                    "bindingType": "bind.peripheral.config",
+                    "selection": "USB_DRD_FS.DEVICE"
                   },
                   "host_instance": [
                     {
@@ -3424,6 +3482,43 @@ solution:
           }
         }
       ],
+      "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32CubeMX2 Config:CRS@2.2.0#HAL CORE Init GPIO and CRS": [
+        {
+          "index": 13,
+          "instanceId": "ae83dcdb-e273-43d2-8668-040b8b2823f4",
+          "entity": "peripheral.crs",
+          "settings": {
+            "parameters": {
+              "info": {
+                "labels": [],
+                "layer": "HAL",
+                "init_type": "called"
+              },
+              "basic": {
+                "init": false,
+                "trimming": {
+                  "auto_trimming": true,
+                  "trimming_value": 48
+                },
+                "sync_signal": {
+                  "sync_source": "USB",
+                  "sync_polarity": "RISING",
+                  "sync_divider": 1
+                },
+                "frequency_error_counter": {
+                  "counter_reload": 47999,
+                  "frequency_error_limit": 34
+                }
+              },
+              "system": {
+                "nvic": {
+                  "enable_interruption": false
+                }
+              }
+            }
+          }
+        }
+      ],
       "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32 LL:GPIO@2.2.0#LL": [
         {
           "index": 0,
@@ -3761,6 +3856,7 @@ project:
     - component: STMicroelectronics::Device:Startup@2.2.0
     - component: STMicroelectronics::Device:STM32 HAL:Core@2.1.0
     - component: STMicroelectronics::Device:STM32 HAL:CORTEX@2.1.0
+    - component: STMicroelectronics::Device:STM32 HAL:CRS@2.0.1
     - component: STMicroelectronics::Device:STM32 HAL:DMA@2.2.0
     - component: STMicroelectronics::Device:STM32 HAL:FLASH_ITF@2.1.1
     - component: STMicroelectronics::Device:STM32 HAL:GPIO@2.2.0
@@ -3776,6 +3872,7 @@ project:
     - component: STMicroelectronics::Device:STM32 HAL DRIVERS CORE:USB DRD@2.2.0
     - component: STMicroelectronics::Device:STM32 LL:BUS@2.1.0
     - component: STMicroelectronics::Device:STM32 LL:Common@2.0.0
+    - component: STMicroelectronics::Device:STM32 LL:CRS@2.1.0
     - component: STMicroelectronics::Device:STM32 LL:DMA@2.2.0
     - component: STMicroelectronics::Device:STM32 LL:EXTI@2.2.0
     - component: STMicroelectronics::Device:STM32 LL:FLASH@2.1.1
@@ -3791,6 +3888,7 @@ project:
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX DEBUG@2.2.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX MPU@2.2.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX NVIC@2.1.1
+    - component: STMicroelectronics::Device:STM32CubeMX2 Config:CRS@2.2.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:ICACHE@2.1.1
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:PCD@2.2.0
     - component: STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.2.0
@@ -3802,6 +3900,7 @@ project:
     - component: STMicroelectronics::USB:STM32CubeMX2 Codegen:CDC_ACM_Device_Class@2.3.0
     - component: STMicroelectronics::USB:STM32CubeMX2 Codegen:Device_Core@2.3.0
     - component: STMicroelectronics::USB:STM32CubeMX2 Config:USBX@2.3.0
+    - component: STMicroelectronics::USB:USBX Controllers Driver:Device@6.5.2
     - component: STMicroelectronics::USB:USBX Core:Common@6.5.2
     - component: STMicroelectronics::USB:USBX Core:Device@6.5.2
     - component: STMicroelectronics::USB:USBX Device Class:CDC ACM@6.5.2

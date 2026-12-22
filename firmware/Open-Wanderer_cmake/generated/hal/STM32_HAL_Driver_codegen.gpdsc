@@ -368,7 +368,7 @@
     <condition id="HAL CORE Init GPIO and CRS">
       <description>STMicroelectronics HAL CRS Init dependencies</description>
       <require condition="CMSIS Core"/>
-      <require Cclass="Device" Cgroup="STM32 LL" Csub="CRS"/>
+      <require Cclass="Device" Cgroup="STM32 HAL" Csub="CRS"/>
     </condition>
     <condition id="HAL CORE Init and ICACHE">
       <description>STMicroelectronics HAL ICACHE Init dependencies</description>
@@ -589,6 +589,13 @@
       <files>
         <file category="source" name="mx_cortex_nvic.c" />
         <file category="header" name="mx_cortex_nvic.h" />
+      </files>
+    </component>
+    <component generator="stm32c5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="CRS"   Cversion="2.2.0" condition="HAL CORE Init GPIO and CRS">
+      <description>TO BE DEFINED</description>
+      <files>
+        <file category="source" name="mx_crs.c" />
+        <file category="header" name="mx_crs.h" />
       </files>
     </component>
     <component generator="stm32c5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="ICACHE"   Cversion="2.1.1" condition="HAL CORE Init and ICACHE">
