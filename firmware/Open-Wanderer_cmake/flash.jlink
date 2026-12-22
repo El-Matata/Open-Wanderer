@@ -1,0 +1,4 @@
+loadfile build/debug_GCC_STM32C552KET6/Open-Wanderer.elf
+r
+g
+exit

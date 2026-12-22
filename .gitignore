@@ -53,3 +53,7 @@ compile_commands.json
 .cache/
 *_bckp
 .~lock.*
+
+
+build/
+firmware.bin
