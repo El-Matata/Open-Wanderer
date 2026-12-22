@@ -326,7 +326,6 @@
     <condition id="HAL CORE Init GPIO and RCC">
       <description>STMicroelectronics HAL Common Init</description>
       <require condition="HAL Generated code"/>
-      <require condition="HAL GPIO Init"/>
       <require Cclass="Device" Cgroup="STM32 HAL" Csub="PWR"/>
       <require Cclass="Device" Cgroup="STM32 HAL" Csub="FLASH_ITF"/>
     </condition>
@@ -615,9 +614,6 @@
     </component>
     <component generator="stm32c5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="RCC"   Cversion="2.2.0" condition="HAL CORE Init GPIO and RCC">
       <description>TO BE DEFINED</description>
-        <Pre_Include_Global_h>
-          #define USE_EXTERNAL_ENV
-        </Pre_Include_Global_h>
       <files>
         <file category="source" name="mx_rcc.c" />
         <file category="header" name="mx_rcc.h" />
@@ -629,7 +625,6 @@
         <file category="source" name="mx_system.c" />
         <file category="header" name="mx_system.h" />
         <file category="header" name="mx_def.h" />
-        <file category="header" name="stm32_external_env.h" />
         <file category="other" name="mx_stm32c5xx_hal_drivers_license.md" />
       </files>
     </component>
