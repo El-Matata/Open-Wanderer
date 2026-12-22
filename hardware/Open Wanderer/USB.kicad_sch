@@ -2513,7 +2513,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MCL_Connector_USB:USB_C_Receptacle_SameSky_UJ20-C-H-G-SMT-2A-P16-TR"
 			(at 92.71 93.98 0)
 			(hide yes)
 			(show_name no)

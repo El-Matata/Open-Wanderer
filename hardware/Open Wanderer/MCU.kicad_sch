@@ -5452,7 +5452,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MCL_Button_Switch_SMD:SW_SPST_GCT_SWT0315-065025GSA"
 			(at 38.1 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -8315,7 +8315,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Bourns_Vertical_PEC12R-3x17F-Sxxxx"
 			(at 35.56 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8338,6 +8338,17 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
+			(at 35.56 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PEC12R-3217F-S0024"
 			(at 35.56 52.07 0)
 			(hide yes)
 			(show_name no)
