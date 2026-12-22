@@ -4259,7 +4259,7 @@ solution:
                   "input_configuration": {
                     "icx_channel_configuration": {
                       "use_channel": true,
-                      "filter_ic": "FDIV1",
+                      "filter_ic": "FDIV32_N8",
                       "input_selection": {
                         "id": "ti1_in0__input_capture_trigger",
                         "direction": "input",
@@ -4273,7 +4273,9 @@ solution:
                         "entity": "peripheral.interconnect.input capture trigger",
                         "queryId": "3b4b75b1-a0e4-46b1-bdbe-6020571c7b62"
                       },
-                      "labels": [],
+                      "labels": [
+                        "ENC_A"
+                      ],
                       "polarity": "RISING"
                     },
                     "capture_unit_configuration": {
@@ -4290,7 +4292,7 @@ solution:
                   "input_configuration": {
                     "icx_channel_configuration": {
                       "use_channel": true,
-                      "filter_ic": "FDIV1",
+                      "filter_ic": "FDIV32_N8",
                       "input_selection": {
                         "id": "ti2_in0__input_capture_trigger",
                         "direction": "input",
@@ -4304,7 +4306,9 @@ solution:
                         "entity": "peripheral.interconnect.input capture trigger",
                         "queryId": "5607e67e-d985-4cfe-b37f-518616bb17ed"
                       },
-                      "labels": [],
+                      "labels": [
+                        "ENC_B"
+                      ],
                       "polarity": "RISING"
                     },
                     "capture_unit_configuration": {

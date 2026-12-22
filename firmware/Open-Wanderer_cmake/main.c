@@ -21,6 +21,7 @@
 
 void vcom_start(void);
 void heartbeat_start(void);
+void encoder_start(void);
 
 /* Private typedef -----------------------------------------------------------*/
 /* Private define ------------------------------------------------------------*/
@@ -52,7 +53,8 @@ int main(void)
     if (app_synctasks_init() != 0)     { while (1) {} }
     vcom_start();
     heartbeat_start();
-
+    encoder_start();
+    
     vTaskStartScheduler();
 
     while (1) {}   /* only reached if the heap is too small */

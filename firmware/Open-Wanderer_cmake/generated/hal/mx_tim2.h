@@ -29,6 +29,11 @@ extern "C" {
 /* Exported types ------------------------------------------------------------*/
 /* Exported constants --------------------------------------------------------*/
 
+/* Aliases of channels labels */
+#define ENC_A_CHANNEL  HAL_TIM_CHANNEL_1
+
+#define ENC_B_CHANNEL  HAL_TIM_CHANNEL_2
+
 /* Exported macros -----------------------------------------------------------*/
 /* Exported variables --------------------------------------------------------*/
 /* Exported functions ------------------------------------------------------- */

@@ -20,6 +20,7 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
   # Add additional source files here
   vcom.c
   heartbeat.c
+  encoder.c
 )
 
 target_include_directories(${CMAKE_PROJECT_NAME} PUBLIC

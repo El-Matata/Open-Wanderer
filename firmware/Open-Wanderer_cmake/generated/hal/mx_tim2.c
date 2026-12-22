@@ -65,7 +65,7 @@ hal_tim_handle_t *mx_tim2_init(void)
 
   ic_config.source    = HAL_TIM_INPUT_TIM2_TI1_GPIO;
   ic_config.polarity  = HAL_TIM_IC_RISING;
-  ic_config.filter    = HAL_TIM_FDIV1;
+  ic_config.filter    = HAL_TIM_FDIV32_N8;
   if (HAL_TIM_IC_SetConfigChannel(&hTIM2, HAL_TIM_CHANNEL_1, &ic_config) != HAL_OK)
   {
     return NULL;
@@ -82,7 +82,7 @@ hal_tim_handle_t *mx_tim2_init(void)
 
   ic_config.source    = HAL_TIM_INPUT_TIM2_TI2_GPIO;
   ic_config.polarity  = HAL_TIM_IC_RISING;
-  ic_config.filter    = HAL_TIM_FDIV1;
+  ic_config.filter    = HAL_TIM_FDIV32_N8;
   if (HAL_TIM_IC_SetConfigChannel(&hTIM2, HAL_TIM_CHANNEL_2, &ic_config) != HAL_OK)
   {
     return NULL;

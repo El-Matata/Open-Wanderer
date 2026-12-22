@@ -1,7 +1,7 @@
 {
   "disclaimer": "Do not modify this file as it is used by STM32CubeMX2 to determine what and how to update your project with new configuration",
   "version": "1.0.0",
-  "timestamp": "2026-12-22T18:59:58.044Z",
+  "timestamp": "2026-12-22T19:06:49.617Z",
   "files": [
     {
       "fileGroup": "project_file",
@@ -431,7 +431,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "a4bd77f44a27e3d279d636926d7132b2d2e6da27329e0fc1ea1ea2e5408b073b"
+        "digest": "4faa32b12147de21df8a6c5baa83dca7f8dae4f2cdc8140d77e00e442bbf0252"
       },
       "file": "generated/hal/mx_tim2.c"
     },
@@ -439,7 +439,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "b5a6fefc98f287765b426660e6bc0703277cd145a3d729fae68b17055c927bac"
+        "digest": "7d443bcdd99be2ab710e4abe7e2768535a6e7e0b3ba8908244377f1f3c1fd21c"
       },
       "file": "generated/hal/mx_tim2.h"
     },
