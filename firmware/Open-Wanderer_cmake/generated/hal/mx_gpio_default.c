@@ -36,6 +36,8 @@ system_status_t mx_gpio_default_init(void)
 
   HAL_RCC_GPIOB_EnableClock();
 
+  HAL_RCC_GPIOC_EnableClock();
+
   HAL_RCC_GPIOH_EnableClock();
 
   /*
@@ -85,21 +87,6 @@ system_status_t mx_gpio_default_init(void)
 
   /*
     GPIO pin labels :
-    PA15  ---------> TFT_DC
-    */
-  /* Configure PA15 GPIO pin in output mode */
-  gpio_config.mode            = HAL_GPIO_MODE_OUTPUT;
-  gpio_config.speed           = HAL_GPIO_SPEED_FREQ_LOW;
-  gpio_config.pull            = HAL_GPIO_PULL_UP;
-  gpio_config.output_type     = HAL_GPIO_OUTPUT_PUSHPULL;
-  gpio_config.init_state      = TFT_DC_INIT_STATE;
-  if (HAL_GPIO_Init(TFT_DC_PORT, TFT_DC_PIN, &gpio_config) != HAL_OK)
-  {
-    return SYSTEM_PERIPHERAL_ERROR;
-  }
-
-  /*
-    GPIO pin labels :
     PB0   ---------> HEARTBEAT
     */
   /* Configure PB0 GPIO pin in output mode */
@@ -115,6 +102,18 @@ system_status_t mx_gpio_default_init(void)
 
   /*
     GPIO pin labels :
+    PB8   ---------> ENC_CLICK
+    */
+  /* Configure PB8 GPIO pin in input mode */
+  gpio_config.mode            = HAL_GPIO_MODE_INPUT;
+  gpio_config.pull            = HAL_GPIO_PULL_NO;
+  if (HAL_GPIO_Init(ENC_CLICK_PORT, ENC_CLICK_PIN, &gpio_config) != HAL_OK)
+  {
+    return SYSTEM_PERIPHERAL_ERROR;
+  }
+
+  /*
+    GPIO pin labels :
     PB15  ---------> TFT_RST
     */
   /* Configure PB15 GPIO pin in output mode */
@@ -124,6 +123,21 @@ system_status_t mx_gpio_default_init(void)
   gpio_config.output_type     = HAL_GPIO_OUTPUT_OPENDRAIN;
   gpio_config.init_state      = TFT_RST_INIT_STATE;
   if (HAL_GPIO_Init(TFT_RST_PORT, TFT_RST_PIN, &gpio_config) != HAL_OK)
+  {
+    return SYSTEM_PERIPHERAL_ERROR;
+  }
+
+  /*
+    GPIO pin labels :
+    PC14  ---------> TFT_DC
+    */
+  /* Configure PC14 GPIO pin in output mode */
+  gpio_config.mode            = HAL_GPIO_MODE_OUTPUT;
+  gpio_config.speed           = HAL_GPIO_SPEED_FREQ_LOW;
+  gpio_config.pull            = HAL_GPIO_PULL_NO;
+  gpio_config.output_type     = HAL_GPIO_OUTPUT_PUSHPULL;
+  gpio_config.init_state      = TFT_DC_INIT_STATE;
+  if (HAL_GPIO_Init(TFT_DC_PORT, TFT_DC_PIN, &gpio_config) != HAL_OK)
   {
     return SYSTEM_PERIPHERAL_ERROR;
   }
@@ -155,10 +169,13 @@ system_status_t mx_gpio_default_deinit(void)
   HAL_CORTEX_NVIC_DisableIRQ(EXTI0_IRQn);
 
   /* De-initialize pins of GPIOA port */
-  HAL_GPIO_DeInit(HAL_GPIOA, LORA_DIO1_PIN | LORA_BUSY_PIN | VBUS_SENSE_PIN | LORA_NSS_PIN | TFT_CS_PIN | SD_CS_PIN | TFT_DC_PIN);
+  HAL_GPIO_DeInit(HAL_GPIOA, LORA_DIO1_PIN | LORA_BUSY_PIN | VBUS_SENSE_PIN | LORA_NSS_PIN | TFT_CS_PIN | SD_CS_PIN);
 
   /* De-initialize pins of GPIOB port */
-  HAL_GPIO_DeInit(HAL_GPIOB, HEARTBEAT_PIN | TFT_RST_PIN);
+  HAL_GPIO_DeInit(HAL_GPIOB, HEARTBEAT_PIN | ENC_CLICK_PIN | TFT_RST_PIN);
+
+  /* De-initialize pins of GPIOC port */
+  HAL_GPIO_DeInit(TFT_DC_PORT, TFT_DC_PIN);
 
   /* De-initialize pins of GPIOH port */
   HAL_GPIO_DeInit(LORA_NRST_PORT, LORA_NRST_PIN);

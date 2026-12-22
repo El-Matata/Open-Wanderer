@@ -66,13 +66,6 @@ extern "C" {
 #define SD_CS_ACTIVE_STATE                              HAL_GPIO_PIN_RESET
 #define SD_CS_INACTIVE_STATE                            HAL_GPIO_PIN_SET
 
-/* GPIO pin aliases for PA15(JTDI) */
-#define TFT_DC_PORT                                     HAL_GPIOA
-#define TFT_DC_PIN                                      HAL_GPIO_PIN_15
-#define TFT_DC_INIT_STATE                               HAL_GPIO_PIN_RESET
-#define TFT_DC_ACTIVE_STATE                             HAL_GPIO_PIN_SET
-#define TFT_DC_INACTIVE_STATE                           HAL_GPIO_PIN_RESET
-
 /* GPIO pin aliases for PB0 */
 #define HEARTBEAT_PORT                                  HAL_GPIOB
 #define HEARTBEAT_PIN                                   HAL_GPIO_PIN_0
@@ -80,12 +73,23 @@ extern "C" {
 #define HEARTBEAT_ACTIVE_STATE                          HAL_GPIO_PIN_SET
 #define HEARTBEAT_INACTIVE_STATE                        HAL_GPIO_PIN_RESET
 
+/* GPIO pin aliases for PB8-BOOT0 */
+#define ENC_CLICK_PORT                                  HAL_GPIOB
+#define ENC_CLICK_PIN                                   HAL_GPIO_PIN_8
+
 /* GPIO pin aliases for PB15 */
 #define TFT_RST_PORT                                    HAL_GPIOB
 #define TFT_RST_PIN                                     HAL_GPIO_PIN_15
 #define TFT_RST_INIT_STATE                              HAL_GPIO_PIN_SET
 #define TFT_RST_ACTIVE_STATE                            HAL_GPIO_PIN_RESET
 #define TFT_RST_INACTIVE_STATE                          HAL_GPIO_PIN_SET
+
+/* GPIO pin aliases for PC14-OSC32_IN(OSC32_IN) */
+#define TFT_DC_PORT                                     HAL_GPIOC
+#define TFT_DC_PIN                                      HAL_GPIO_PIN_14
+#define TFT_DC_INIT_STATE                               HAL_GPIO_PIN_RESET
+#define TFT_DC_ACTIVE_STATE                             HAL_GPIO_PIN_SET
+#define TFT_DC_INACTIVE_STATE                           HAL_GPIO_PIN_RESET
 
 /* GPIO pin aliases for PH1-OSC_OUT(PH1) */
 #define LORA_NRST_PORT                                  HAL_GPIOH

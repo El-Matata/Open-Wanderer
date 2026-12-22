@@ -40,6 +40,7 @@ extern "C" {
 #include "mx_spi1.h"
 #include "mx_spi3.h"
 #include "mx_tim6.h"
+#include "mx_tim2.h"
 /* Exported types ------------------------------------------------------------*/
 /* Exported constants --------------------------------------------------------*/
 /* Exported macros -----------------------------------------------------------*/
@@ -142,6 +143,12 @@ extern "C" {
       As a result, no aliases are generated for mx_tim6_init
     ************************************************************* */
 
+  /* *************************************************************
+    TIM2: No software label has been defined for this peripheral instance
+      in the STM32CubeMX2 configuration panel.
+      As a result, no aliases are generated for mx_tim2_init
+    ************************************************************* */
+
 /* ########################################################### */
 
 /* ########### Aliases to De-Initialization functions ########### */
@@ -239,6 +246,12 @@ extern "C" {
       As a result, no aliases are generated for mx_tim6_deinit
     ************************************************************* */
 
+  /* *************************************************************
+    TIM2: No software label has been defined for this peripheral instance
+      in the STM32CubeMX2 configuration panel.
+      As a result, no aliases are generated for mx_tim2_deinit
+    ************************************************************* */
+
 /* ########################################################### */
 
 /* ########### Aliases to get HAL handle functions ########### */
@@ -307,6 +320,12 @@ extern "C" {
     TIM6: No software label has been defined for this peripheral instance
       in the STM32CubeMX2 configuration panel.
       As a result, no aliases are generated for mx_tim6_gethandle
+    ************************************************************* */
+
+  /* *************************************************************
+    TIM2: No software label has been defined for this peripheral instance
+      in the STM32CubeMX2 configuration panel.
+      As a result, no aliases are generated for mx_tim2_gethandle
     ************************************************************* */
 
 /* ########################################################### */
