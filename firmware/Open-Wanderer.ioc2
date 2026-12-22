@@ -509,7 +509,7 @@
     },
     "HAL_CORTEX_PROJECT_USE_HAL": {
       "name": "HAL_CORTEX_PROJECT_USE_HAL",
-      "value": 5,
+      "value": 6,
       "originator": "sw-config-semaphore"
     },
     "HAL_ICACHE_CORE_ENABLED": {
@@ -549,7 +549,7 @@
     },
     "HAL_SYSTEM_CORE_EXTI_CALLBACK_USER_DATA": {
       "name": "HAL_SYSTEM_CORE_EXTI_CALLBACK_USER_DATA",
-      "value": false,
+      "value": true,
       "originator": "6b9bec9c-0011-4ffc-af8f-b88fab583832"
     },
     "HAL_GPIO_PROJECT_USE_HAL": {
@@ -621,6 +621,16 @@
       "name": "HAL_LPTIM_PROJECT_USE_HAL",
       "value": 1,
       "originator": "sw-config-semaphore"
+    },
+    "HAL_EXTI_PROJECT_USE_HAL": {
+      "name": "HAL_EXTI_PROJECT_USE_HAL",
+      "value": 1,
+      "originator": "sw-config-semaphore"
+    },
+    "HAL_EXTI_SYSTEM_GPIO_STANDARD_EXTI": {
+      "name": "HAL_EXTI_SYSTEM_GPIO_STANDARD_EXTI",
+      "value": 1,
+      "originator": "sw-config-semaphore"
     }
   }
 }"""
@@ -685,8 +695,31 @@
 "File: .settings/exti.store.json" = """
 {
   "version": 2,
-  "resourcesAllocations": [],
-  "resourcesNeeds": []
+  "resourcesAllocations": [
+    {
+      "resourceId": "EXTI0",
+      "parentResourceId": "PA0",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32CubeMX2 Config:GPIO@2.2.0#HAL GPIO Init",
+      "needId": "f904394f-7df4-4cc0-9221-7e81541a6442",
+      "needType": "need.exti.lines",
+      "selector": "*",
+      "entity": "peripheral.EVENTCTL",
+      "swProjectURI": "cube:68df5566-3b6e-46bc-a6cb-5b07cc2635df/bea5e06b-993c-41be-8590-173253d88215",
+      "swInstanceId": "339b3c14-205e-4d2f-9097-8d9aeacc7cdf"
+    }
+  ],
+  "resourcesNeeds": [
+    {
+      "needType": "need.exti.lines",
+      "projectUri": "cube:68df5566-3b6e-46bc-a6cb-5b07cc2635df/bea5e06b-993c-41be-8590-173253d88215",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32CubeMX2 Config:GPIO@2.2.0#HAL GPIO Init",
+      "componentInstanceId": "339b3c14-205e-4d2f-9097-8d9aeacc7cdf",
+      "selector": "*",
+      "id": "f904394f-7df4-4cc0-9221-7e81541a6442",
+      "owner": "PA0",
+      "propertyPath": ""
+    }
+  ]
 }"""
 "File: .settings/global-project-components.store.json" = """
 {
@@ -773,6 +806,13 @@
           "priority": 0,
           "subpriority": 0,
           "used": true
+        },
+        {
+          "id": 17,
+          "name": "EXTI0",
+          "priority": 5,
+          "subpriority": 0,
+          "used": true
         }
       ],
       "needs": [
@@ -800,6 +840,11 @@
           "needId": "f9ab938d-f4bb-4319-b19c-f449179636d6",
           "destination": "SysTick",
           "owner": "Cortex-M33"
+        },
+        {
+          "needId": "d98a8502-87bb-49be-89e9-f3e7417224fa",
+          "destination": "EXTI0",
+          "owner": "EXTI0"
         }
       ]
     }
@@ -853,6 +898,16 @@
       "selector": "system:SysTick",
       "id": "f9ab938d-f4bb-4319-b19c-f449179636d6",
       "owner": "Cortex-M33",
+      "propertyPath": ""
+    },
+    {
+      "needType": "need.interrupt.lines",
+      "projectUri": "cube:68df5566-3b6e-46bc-a6cb-5b07cc2635df/bea5e06b-993c-41be-8590-173253d88215",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32 LL:EXTI@2.2.0#LL",
+      "componentInstanceId": "339b3c14-205e-4d2f-9097-8d9aeacc7cdf",
+      "selector": "*",
+      "id": "d98a8502-87bb-49be-89e9-f3e7417224fa",
+      "owner": "EXTI0",
       "propertyPath": ""
     }
   ]
@@ -2714,6 +2769,14 @@ solution:
         "label": "STM32 LL:LPTIM",
         "expanded": true,
         "userAdded": false
+      },
+      {
+        "$type": "http://st.com/schema/sw-composer#//SWComponent",
+        "id": "d02f8008-7df3-4817-ab64-5ce326293efd",
+        "componentDescriptionId": "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32 HAL:EXTI@2.2.0#HAL EXTI",
+        "label": "STM32 HAL:EXTI",
+        "expanded": true,
+        "userAdded": false
       }
     ]
   }
@@ -2821,8 +2884,8 @@ solution:
                 "use_hal_eth_max_tx_ch_nb": 1
               },
               "exti_feature": {
-                "use_register_callback": false,
-                "user_data": false
+                "use_register_callback": true,
+                "user_data": true
               },
               "fdcan_feature": {
                 "use_register_callback": false,
@@ -3485,7 +3548,7 @@ solution:
                 "periph_init": 0,
                 "ll_timeout_mechanism": 0,
                 "default_exception_irq": false,
-                "exti_callback_user_data": false
+                "exti_callback_user_data": true
               },
               "debug": {
                 "assert_dbg_param": false,
@@ -4410,7 +4473,20 @@ solution:
                   "basic": {
                     "mode": "INPUT",
                     "pull": "NO",
-                    "enable_exti": false
+                    "enable_exti": true,
+                    "exti_config": {
+                      "needs": [
+                        {
+                          "needType": "need.exti.lines",
+                          "projectUri": "cube:68df5566-3b6e-46bc-a6cb-5b07cc2635df/bea5e06b-993c-41be-8590-173253d88215",
+                          "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32CubeMX2 Config:GPIO@2.2.0#HAL GPIO Init",
+                          "componentInstanceId": "339b3c14-205e-4d2f-9097-8d9aeacc7cdf",
+                          "selector": "*",
+                          "id": "f904394f-7df4-4cc0-9221-7e81541a6442",
+                          "owner": "PA0"
+                        }
+                      ]
+                    }
                   }
                 },
                 {
@@ -4444,8 +4520,8 @@ solution:
                     "mode": "OUTPUT",
                     "pull": "NO",
                     "enable_exti": false,
-                    "output_active_state": "SET",
-                    "output_init_state": "RESET",
+                    "output_active_state": "RESET",
+                    "output_init_state": "SET",
                     "output_type": "PUSHPULL",
                     "speed": "LOW"
                   }
@@ -4534,8 +4610,8 @@ solution:
                     "mode": "OUTPUT",
                     "pull": "NO",
                     "enable_exti": false,
-                    "output_active_state": "SET",
-                    "output_init_state": "RESET",
+                    "output_active_state": "RESET",
+                    "output_init_state": "SET",
                     "output_type": "PUSHPULL",
                     "speed": "LOW"
                   }
@@ -5280,6 +5356,39 @@ solution:
             }
           }
         }
+      ],
+      "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32 LL:EXTI@2.2.0#LL": [
+        {
+          "index": 13,
+          "needId": "f904394f-7df4-4cc0-9221-7e81541a6442",
+          "rootId": "339b3c14-205e-4d2f-9097-8d9aeacc7cdf",
+          "needType": "need.exti.lines",
+          "parentId": "339b3c14-205e-4d2f-9097-8d9aeacc7cdf",
+          "settings": {
+            "labels": [],
+            "basic": {
+              "interruption": {
+                "enable_interruption": true,
+                "irq_handler_generation": true,
+                "nvic": {
+                  "needs": [
+                    {
+                      "needType": "need.interrupt.lines",
+                      "projectUri": "cube:68df5566-3b6e-46bc-a6cb-5b07cc2635df/bea5e06b-993c-41be-8590-173253d88215",
+                      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32 LL:EXTI@2.2.0#LL",
+                      "componentInstanceId": "339b3c14-205e-4d2f-9097-8d9aeacc7cdf",
+                      "selector": "*",
+                      "id": "d98a8502-87bb-49be-89e9-f3e7417224fa",
+                      "owner": "EXTI0"
+                    }
+                  ]
+                }
+              },
+              "mode": "NONE",
+              "trigger_detection": "RISING"
+            }
+          }
+        }
       ]
     },
     "version": 2
@@ -5548,6 +5657,7 @@ project:
     - component: STMicroelectronics::Device:STM32 HAL:CORTEX@2.1.0
     - component: STMicroelectronics::Device:STM32 HAL:CRS@2.0.1
     - component: STMicroelectronics::Device:STM32 HAL:DMA@2.2.0
+    - component: STMicroelectronics::Device:STM32 HAL:EXTI@2.2.0
     - component: STMicroelectronics::Device:STM32 HAL:FLASH_ITF@2.1.1
     - component: STMicroelectronics::Device:STM32 HAL:GPIO@2.2.0
     - component: STMicroelectronics::Device:STM32 HAL:ICACHE@2.1.1

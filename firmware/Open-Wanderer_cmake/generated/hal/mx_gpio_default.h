@@ -48,9 +48,9 @@ extern "C" {
 /* GPIO pin aliases for PA4 */
 #define LORA_NSS_PORT                                   HAL_GPIOA
 #define LORA_NSS_PIN                                    HAL_GPIO_PIN_4
-#define LORA_NSS_INIT_STATE                             HAL_GPIO_PIN_RESET
-#define LORA_NSS_ACTIVE_STATE                           HAL_GPIO_PIN_SET
-#define LORA_NSS_INACTIVE_STATE                         HAL_GPIO_PIN_RESET
+#define LORA_NSS_INIT_STATE                             HAL_GPIO_PIN_SET
+#define LORA_NSS_ACTIVE_STATE                           HAL_GPIO_PIN_RESET
+#define LORA_NSS_INACTIVE_STATE                         HAL_GPIO_PIN_SET
 
 /* GPIO pin aliases for PA8 */
 #define TFT_CS_PORT                                     HAL_GPIOA
@@ -90,9 +90,9 @@ extern "C" {
 /* GPIO pin aliases for PH1-OSC_OUT(PH1) */
 #define LORA_NRST_PORT                                  HAL_GPIOH
 #define LORA_NRST_PIN                                   HAL_GPIO_PIN_1
-#define LORA_NRST_INIT_STATE                            HAL_GPIO_PIN_RESET
-#define LORA_NRST_ACTIVE_STATE                          HAL_GPIO_PIN_SET
-#define LORA_NRST_INACTIVE_STATE                        HAL_GPIO_PIN_RESET
+#define LORA_NRST_INIT_STATE                            HAL_GPIO_PIN_SET
+#define LORA_NRST_ACTIVE_STATE                          HAL_GPIO_PIN_RESET
+#define LORA_NRST_INACTIVE_STATE                        HAL_GPIO_PIN_SET
 
 /* Exported macros -----------------------------------------------------------*/
 /* Exported variables --------------------------------------------------------*/
@@ -112,6 +112,17 @@ system_status_t mx_gpio_default_init(void);
   * @brief  De-initialize gpio_default instance.
   */
 system_status_t mx_gpio_default_deinit(void);
+
+/**
+  * @brief  Get the EXTI0 object.
+  * @retval Pointer on the EXTI0 Handle
+  */
+hal_exti_handle_t *mx_gpio_default_exti0_gethandle(void);
+
+/******************************************************************************/
+/*                            EXTI Line0 interrupt                            */
+/******************************************************************************/
+void EXTI0_IRQHandler(void);
 
 #ifdef __cplusplus
 }
