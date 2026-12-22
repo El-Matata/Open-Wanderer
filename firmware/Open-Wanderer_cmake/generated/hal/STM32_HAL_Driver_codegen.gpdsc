@@ -384,7 +384,7 @@
       <description>STMicroelectronics HAL ADC Init dependencies</description>
       <require condition="HAL CORE GPIO DMA Init"/>
       <require condition="HAL System Init"/>
-      <require Cclass="Device" Cgroup="STM32 LL" Csub="ADC"/>
+      <require Cclass="Device" Cgroup="STM32 HAL" Csub="ADC"/>
     </condition>
     <condition id="HAL CORE GPIO Init and COMP">
       <description>STMicroelectronics HAL COMP Init dependencies</description>
@@ -401,7 +401,7 @@
     <condition id="HAL CORE GPIO DMA Init and LPTIM">
       <description>STMicroelectronics HAL LPTIM Init dependencies</description>
       <require condition="HAL CORE GPIO DMA Init"/>
-      <require Cclass="Device" Cgroup="STM32 LL" Csub="LPTIM"/>
+      <require Cclass="Device" Cgroup="STM32 HAL" Csub="LPTIM"/>
     </condition>
     <condition id="HAL CORE GPIO DMA Init and I2C">
       <description>STMicroelectronics HAL I2C Init dependencies</description>
@@ -444,7 +444,7 @@
       <description>STMicroelectronics HAL SPI Init dependencies</description>
       <require condition="HAL CORE GPIO DMA Init"/>
       <require condition="HAL System Init"/>
-      <require Cclass="Device" Cgroup="STM32 LL" Csub="SPI"/>
+      <require Cclass="Device" Cgroup="STM32 HAL" Csub="SPI"/>
     </condition>
     <condition id="HAL CORE GPIO DMA Init and UART">
       <description>STMicroelectronics HAL UART Init dependencies</description>
@@ -562,6 +562,13 @@
     </condition>
   </conditions>
   <components>
+    <component generator="stm32c5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="ADC"   Cversion="2.2.0" condition="HAL CORE GPIO DMA Init and ADC">
+      <description>TO BE DEFINED</description>
+      <files>
+        <file category="source" name="mx_adc1.c" />
+        <file category="header" name="mx_adc1.h" />
+      </files>
+    </component>
     <component generator="stm32c5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="CORE"   Cversion="2.2.0" condition="HAL Generated code">
       <description>TO BE DEFINED</description>
       <files>
@@ -598,11 +605,25 @@
         <file category="header" name="mx_crs.h" />
       </files>
     </component>
+    <component generator="stm32c5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="GPIO"   Cversion="2.2.0" condition="HAL GPIO Init">
+      <description>TO BE DEFINED</description>
+      <files>
+        <file category="source" name="mx_gpio_default.c" />
+        <file category="header" name="mx_gpio_default.h" />
+      </files>
+    </component>
     <component generator="stm32c5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="ICACHE"   Cversion="2.1.1" condition="HAL CORE Init and ICACHE">
       <description>TO BE DEFINED</description>
       <files>
         <file category="source" name="mx_icache.c" />
         <file category="header" name="mx_icache.h" />
+      </files>
+    </component>
+    <component generator="stm32c5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="LPTIM"   Cversion="2.2.0" condition="HAL CORE GPIO DMA Init and LPTIM">
+      <description>TO BE DEFINED</description>
+      <files>
+        <file category="source" name="mx_lptim1.c" />
+        <file category="header" name="mx_lptim1.h" />
       </files>
     </component>
     <component generator="stm32c5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="PCD"   Cversion="2.2.0" condition="HAL CORE GPIO Init and PCD">
@@ -614,9 +635,21 @@
     </component>
     <component generator="stm32c5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="RCC"   Cversion="2.2.0" condition="HAL CORE Init GPIO and RCC">
       <description>TO BE DEFINED</description>
+        <Pre_Include_Global_h>
+          #define USE_EXTERNAL_ENV
+        </Pre_Include_Global_h>
       <files>
         <file category="source" name="mx_rcc.c" />
         <file category="header" name="mx_rcc.h" />
+      </files>
+    </component>
+    <component generator="stm32c5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="SPI"   Cversion="2.2.0" condition="HAL CORE GPIO DMA Init and SPI">
+      <description>TO BE DEFINED</description>
+      <files>
+        <file category="source" name="mx_spi1.c" />
+        <file category="header" name="mx_spi1.h" />
+        <file category="source" name="mx_spi3.c" />
+        <file category="header" name="mx_spi3.h" />
       </files>
     </component>
     <component generator="stm32c5xx_hal_mx2codegen" Cclass="Device" Cgroup="STM32CubeMX2 Config" Csub="System"   Cversion="2.2.0" condition="HAL System Init">
@@ -625,6 +658,7 @@
         <file category="source" name="mx_system.c" />
         <file category="header" name="mx_system.h" />
         <file category="header" name="mx_def.h" />
+        <file category="header" name="stm32_external_env.h" />
         <file category="other" name="mx_stm32c5xx_hal_drivers_license.md" />
       </files>
     </component>

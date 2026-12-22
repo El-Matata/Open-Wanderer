@@ -108,11 +108,37 @@ void mx_rcc_deinit(void)
   */
 system_status_t mx_rcc_peripherals_clock_config(void)
 {
+  /* Peripherals using PCLK1 (144 MHz):
+    SPI3
+  */
+
+  /* Peripherals using PCLK2 (144 MHz):
+    SPI1
+  */
+
+  /* Peripherals using PCLK3 (144 MHz):
+    LPTIM1
+  */
+
   /* Peripherals using HSIDIV3 (48 MHz):
     USB_DRD_FS
     CRS
   */
   if (HAL_RCC_HSIDIV3_Enable() != HAL_OK)
+  {
+    return SYSTEM_CLOCK_ERROR;
+  }
+
+  /* Peripherals using PSIS (144 MHz):
+    ADC1
+  */
+
+  /* PSIS already enabled inside mx_rcc_init() */
+
+  /* Peripherals using ADC_DAC_DIV (36 MHz):
+    ADC1
+  */
+  if (HAL_RCC_ADCDAC_SetKernelClkPrescaler(HAL_RCC_ADCDAC_PRESCALER4) != HAL_OK)
   {
     return SYSTEM_CLOCK_ERROR;
   }

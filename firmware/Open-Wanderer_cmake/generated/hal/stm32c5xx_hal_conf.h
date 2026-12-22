@@ -99,7 +99,7 @@ extern "C" {
   * @{
   */
 /* ########################## HAL_ADC Config #################################### */
-#define USE_HAL_ADC_MODULE                      0U
+#define USE_HAL_ADC_MODULE                      1U
 /* Enable the gating of the peripheral clock in the HAL_ADC_Init. */
 #define USE_HAL_ADC_CLK_ENABLE_MODEL            HAL_CLK_ENABLE_NO
 /* Enable register callback in the HAL ADC. */
@@ -522,7 +522,7 @@ extern "C" {
   * @{
   */
 /* ########################## HAL_LPTIM Config ################################## */
-#define USE_HAL_LPTIM_MODULE                    0U
+#define USE_HAL_LPTIM_MODULE                    1U
 /* Enable the gating of the peripheral clock in the HAL_LPTIM_Init. */
 #define USE_HAL_LPTIM_CLK_ENABLE_MODEL          HAL_CLK_ENABLE_NO
 /* Enable register callback in the HAL LPTIM. */
@@ -721,7 +721,7 @@ extern "C" {
   * @{
   */
 /* ########################## HAL_SPI Config #################################### */
-#define USE_HAL_SPI_MODULE                      0U
+#define USE_HAL_SPI_MODULE                      1U
 /* Enable the gating of the peripheral clock in the HAL_SPI_Init. */
 #define USE_HAL_SPI_CLK_ENABLE_MODEL            HAL_CLK_ENABLE_NO
 /* Enable register callback in the HAL SPI. */
