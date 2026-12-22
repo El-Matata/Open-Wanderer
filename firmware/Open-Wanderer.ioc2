@@ -2774,6 +2774,34 @@ solution:
                     "buffer_type": "single",
                     "direction": "IN",
                     "number": 0
+                  },
+                  {
+                    "size": 64,
+                    "buffer_address": "0x80",
+                    "buffer_type": "single",
+                    "direction": "OUT",
+                    "number": 0
+                  },
+                  {
+                    "size": 64,
+                    "buffer_address": "0xC0",
+                    "buffer_type": "single",
+                    "direction": "IN",
+                    "number": 1
+                  },
+                  {
+                    "size": 64,
+                    "buffer_address": "0x100",
+                    "buffer_type": "single",
+                    "direction": "OUT",
+                    "number": 1
+                  },
+                  {
+                    "size": 64,
+                    "buffer_address": "0x140",
+                    "buffer_type": "single",
+                    "direction": "IN",
+                    "number": 2
                   }
                 ],
                 "core_speed": "SPEED_FS",
@@ -2954,7 +2982,7 @@ solution:
                   }
                 },
                 "applicative": {
-                  "usbx_system_stack_size": 512,
+                  "usbx_system_stack_size": 10240,
                   "usbx_device_generate_init_code": true,
                   "usbx_device_application_thread_name": "app_ux_device_thread_entry",
                   "usbx_device_application_thread_size": 1024,

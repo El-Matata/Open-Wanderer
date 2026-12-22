@@ -17,62 +17,25 @@
 
 /* Includes ------------------------------------------------------------------*/
 #include "mx_usbx_device_cdc_acm.h"
-/* Private typedef -----------------------------------------------------------*/
-/* Private define ------------------------------------------------------------*/
+
 void vcom_open(void *inst);
 void vcom_close(void);
-/* Private macro -------------------------------------------------------------*/
-/* Private variables ---------------------------------------------------------*/
-/* Private function prototypes -----------------------------------------------*/
 
-/**
-  * @brief  usbd_cdc_acm_activate
-  *         This function is called when insertion of a CDC ACM device.
-  * @param  cdc_acm_instance: Pointer to the cdc acm class instance.
-  * @retval none
-  */
+/* Called when the PC configures the port */
 VOID usbd_cdc_acm_activate(VOID *cdc_acm_instance)
 {
-  UX_PARAMETER_NOT_USED(cdc_acm_instance);
-
-  return;
+  vcom_open(cdc_acm_instance);
 }
 
-/**
-  * @brief  usbd_cdc_acm_deactivate
-  *         This function is called when extraction of a CDC ACM device.
-  * @param  cdc_acm_instance: Pointer to the cdc acm class instance.
-  * @retval none
-  */
-VOID usbd_cdc_acm_deactivate(VOID *cdc_acm_instance)
-{
-  UX_PARAMETER_NOT_USED(cdc_acm_instance);
-
-  return;
-}
-
-/**
-  * @brief  usbd_cdc_acm_ParameterChange
-  *         This function is invoked to manage the CDC ACM class requests.
-  * @param  cdc_acm_instance: Pointer to the cdc acm class instance.
-  * @retval none
-  */
-VOID usbd_cdc_acm_ParameterChange(VOID *cdc_acm_instance)
-{
-  UX_PARAMETER_NOT_USED(cdc_acm_instance);
-
-  return;
-}
-
-VOID usbd_cdc_acm_activate(VOID *cdc_acm_instance)
-{
-  vcom_open(cdc_acm_instance);      /* replaces UX_PARAMETER_NOT_USED(...) */
-  return;
-}
-
+/* Called when the port is disconnected */
 VOID usbd_cdc_acm_deactivate(VOID *cdc_acm_instance)
 {
   UX_PARAMETER_NOT_USED(cdc_acm_instance);
   vcom_close();
-  return;
+}
+
+/* Called when the PC changes the serial settings (baud rate, DTR...) */
+VOID usbd_cdc_acm_ParameterChange(VOID *cdc_acm_instance)
+{
+  UX_PARAMETER_NOT_USED(cdc_acm_instance);
 }

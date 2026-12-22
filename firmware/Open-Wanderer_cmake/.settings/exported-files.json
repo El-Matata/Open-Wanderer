@@ -1,7 +1,7 @@
 {
   "disclaimer": "Do not modify this file as it is used by STM32CubeMX2 to determine what and how to update your project with new configuration",
   "version": "1.0.0",
-  "timestamp": "2026-12-22T04:10:34.902Z",
+  "timestamp": "2026-12-22T04:28:06.095Z",
   "files": [
     {
       "fileGroup": "project_file",
@@ -375,7 +375,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "2f00e842680e8fd239fb635d87d972e639732aa1de191f79a9603b9cb10048f4"
+        "digest": "e4d8d5576c8db692a0404c772dff4a322fba640dc69b0d0297852db6d807e6fd"
       },
       "file": "generated/hal/mx_usb_drd_fs.c"
     },
@@ -495,7 +495,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "8f7dceb989bb36dbcec578374e2b524946b05f3686579c8d03d444a879d137c6"
+        "digest": "c5bca842495fc086d35f30518c5d6172fa6d7d30201acdc49b4787cb08af8468"
       },
       "file": "generated/middleware/mx_usbx_app.h"
     },

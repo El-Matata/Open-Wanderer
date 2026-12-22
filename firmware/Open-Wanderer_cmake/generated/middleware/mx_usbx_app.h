@@ -28,7 +28,7 @@ extern "C" {
 #include "stm32_hal.h"
 /* Exported types ------------------------------------------------------------*/
 /* Exported constants --------------------------------------------------------*/
-#define APP_DEFAULT_STACK_SIZE              512
+#define APP_DEFAULT_STACK_SIZE              10240
 #define UX_DEVICE_APP_THREAD_STACK_SIZE     1024
 #define UX_DEVICE_APP_THREAD_PRIO           10
 #define UX_DEVICE_APP_THREAD_NAME           "app_ux_device_thread_entry"
