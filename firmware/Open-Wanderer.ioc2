@@ -19,9 +19,9 @@
     },
     {
       "id": "HSE",
-      "value": 8000000,
+      "value": "16000000",
       "isLocked": false,
-      "outFrequency": 8000000
+      "outFrequency": 16000000
     },
     {
       "id": "HSI",
@@ -33,7 +33,7 @@
       "id": "HSE_Divider_RTC",
       "value": 1,
       "isLocked": false,
-      "outFrequency": 8000000
+      "outFrequency": 16000000
     },
     {
       "id": "RTC_Clock_Source",
@@ -421,9 +421,9 @@
     },
     {
       "id": "PSI_Clock_Mux",
-      "value": "HSI_DIV_18_inputid",
+      "value": "HSE_inputid",
       "isLocked": false,
-      "outFrequency": 8000000
+      "outFrequency": 16000000
     },
     {
       "id": "HSI_DIV_18",
@@ -554,7 +554,7 @@
     },
     "HAL_GPIO_PROJECT_USE_HAL": {
       "name": "HAL_GPIO_PROJECT_USE_HAL",
-      "value": 5,
+      "value": 6,
       "originator": "sw-config-semaphore"
     },
     "HAL_PCD_PROJECT_USE_HAL": {
@@ -596,6 +596,16 @@
       "name": "HAL_CRS_PROJECT_USE_HAL",
       "value": 1,
       "originator": "sw-config-semaphore"
+    },
+    "RCC_PROJECT_HSE_STARTUP_TIME": {
+      "name": "RCC_PROJECT_HSE_STARTUP_TIME",
+      "value": 100,
+      "originator": "1315e68e-0234-49cb-bd0a-f4a165a0cbc3"
+    },
+    "RCC_PROJECT_HSE": {
+      "name": "RCC_PROJECT_HSE",
+      "value": true,
+      "originator": "1315e68e-0234-49cb-bd0a-f4a165a0cbc3"
     }
   }
 }"""
@@ -1246,6 +1256,30 @@
         },
         "pinned": false,
         "ownedByUser": false
+      },
+      {
+        "id": "73953586-96e5-4cac-a9cd-eb83e1c7d5bd",
+        "needId": "73953586-96e5-4cac-a9cd-eb83e1c7d5bd",
+        "pin": {
+          "name": "PH0-OSC_IN(PH0)",
+          "position": "2",
+          "type": "gpio",
+          "powerSource": "VDD",
+          "ioStructureOptions": [
+            "f"
+          ],
+          "ioType": "I/O",
+          "ioStructure": "FT",
+          "index": 0,
+          "port": "H"
+        },
+        "signal": {
+          "instance": "RCC",
+          "name": "RCC_OSC_IN",
+          "type": "additional"
+        },
+        "pinned": false,
+        "ownedByUser": false
       }
     ]
   },
@@ -1287,6 +1321,15 @@
       "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32CubeMX2 Config:CORTEX DEBUG@2.2.0#HAL CORE Init GPIO and CORTEX",
       "signal": "DEBUG_SWCLK",
       "instanceName": "CM33"
+    },
+    {
+      "id": "73953586-96e5-4cac-a9cd-eb83e1c7d5bd",
+      "needId": "73953586-96e5-4cac-a9cd-eb83e1c7d5bd",
+      "softwareProjectId": "bea5e06b-993c-41be-8590-173253d88215",
+      "componentInstanceId": "1315e68e-0234-49cb-bd0a-f4a165a0cbc3",
+      "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.2.0#HAL CORE Init GPIO and RCC",
+      "signal": "RCC_OSC_IN",
+      "instanceName": "RCC"
     },
     {
       "id": "9592e382-0225-4875-b5dc-7b00066a8ec0",
@@ -2446,7 +2489,7 @@ solution:
                 "flash_latency": 4,
                 "flash_programming_delay": 2,
                 "hse": {
-                  "state": "OFF",
+                  "state": "BYPASS_DIGITAL",
                   "enable_css": false,
                   "startup_time": 100
                 },
@@ -2486,6 +2529,26 @@ solution:
                 "nvic": {
                   "enable_interruption": false,
                   "enable_css_nmi": false
+                },
+                "gpio": {
+                  "hse_in": {
+                    "needs": [
+                      {
+                        "needType": "need.pinout.signals",
+                        "projectUri": "cube:68df5566-3b6e-46bc-a6cb-5b07cc2635df/bea5e06b-993c-41be-8590-173253d88215",
+                        "componentId": "STMicroelectronics.stm32c5xx_hal_drivers.2.2.0$STMicroelectronics::Device:STM32CubeMX2 Config:RCC@2.2.0#HAL CORE Init GPIO and RCC",
+                        "componentInstanceId": "1315e68e-0234-49cb-bd0a-f4a165a0cbc3",
+                        "selector": "OSC_IN",
+                        "id": "73953586-96e5-4cac-a9cd-eb83e1c7d5bd",
+                        "owner": "RCC",
+                        "constraints": {
+                          "mode": {
+                            "const": "ANALOG"
+                          }
+                        }
+                      }
+                    ]
+                  }
                 }
               },
               "runtime": {
@@ -3615,6 +3678,16 @@ solution:
           "rootId": "5789ac61-7a1e-42ec-bb4d-180b906f9288",
           "needType": "need.pinout.signals",
           "parentId": "5789ac61-7a1e-42ec-bb4d-180b906f9288",
+          "settings": {
+            "label_name": []
+          }
+        },
+        {
+          "index": 5,
+          "needId": "73953586-96e5-4cac-a9cd-eb83e1c7d5bd",
+          "rootId": "1315e68e-0234-49cb-bd0a-f4a165a0cbc3",
+          "needType": "need.pinout.signals",
+          "parentId": "1315e68e-0234-49cb-bd0a-f4a165a0cbc3",
           "settings": {
             "label_name": []
           }

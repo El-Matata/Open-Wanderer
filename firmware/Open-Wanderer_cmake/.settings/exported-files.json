@@ -1,7 +1,7 @@
 {
   "disclaimer": "Do not modify this file as it is used by STM32CubeMX2 to determine what and how to update your project with new configuration",
   "version": "1.0.0",
-  "timestamp": "2026-12-22T04:28:06.095Z",
+  "timestamp": "2026-12-22T05:05:06.236Z",
   "files": [
     {
       "fileGroup": "project_file",
@@ -191,7 +191,15 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "0eb89b708f7136da382a5e1da43690ae4211d9d1472878e8605d0d561d7af579"
+        "digest": "3bf572e1a8bbff0e1aac8e29ff138b64eafdd56dc4d0fe1f42ce28bd4ff89d3f"
+      },
+      "file": "generated/hal/Pre_Include_Global.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "dd08f62caecf5b334950b7dc0e2cd576c5a2425e61dce2211025d298284a1a1e"
       },
       "file": "generated/hal/STM32_HAL_Driver_codegen.cmake"
     },
@@ -199,7 +207,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "ff9697bb7a626e6efa1155278c5e8d9f796f7b0d85be25ed9ffc55c0a5cb3e91"
+        "digest": "ef0713925946b817b36af882876d13d006c96e18505252f7cddca5ad3966c7b9"
       },
       "file": "generated/hal/STM32_HAL_Driver_codegen.gpdsc"
     },
@@ -303,7 +311,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "67e8c4ccdc47d5b5746e3af217aac470bff7b13c804b256ba832451721130daf"
+        "digest": "a85eb536e4b23d0b0dcf480d8218eee89bdd51139661fd28cd8cee363a3d16a2"
       },
       "file": "generated/hal/mx_rcc.c"
     },
@@ -386,6 +394,14 @@
         "digest": "fc15a4b50f5aee842e97809f207b5d44e90fc333bc9f4b2fab5b235f71e1a548"
       },
       "file": "generated/hal/mx_usb_drd_fs.h"
+    },
+    {
+      "fileGroup": "generated",
+      "checksum": {
+        "algo": "sha256",
+        "digest": "2e55855438b83511ca87106a04a554199d36f636bf7d9a7639e18432e9aef17b"
+      },
+      "file": "generated/hal/stm32_external_env.h"
     },
     {
       "fileGroup": "generated",
@@ -2055,7 +2071,7 @@
       "fileGroup": "RTE",
       "checksum": {
         "algo": "sha256",
-        "digest": "85052af614f83fd09b992d1cddb9a4c6477380348d2de4dd5d2a35cbc66a5ccd"
+        "digest": "cf886199701255a926865cb9ea8d88297ca84a6113f5d725376b15e8d393f634"
       },
       "file": "user_modifiable/_debug_GCC_STM32C552KET6/Pre_Include_Global.h"
     },
@@ -2071,7 +2087,7 @@
       "fileGroup": "RTE",
       "checksum": {
         "algo": "sha256",
-        "digest": "34bcd1ed919eaa49f29ea2e8a33eed0069e0ecf7980c4141957926bdce90b83d"
+        "digest": "669c243473ed1617a766343b05a5520b5c2d40226f9eff477e8069dc63905b22"
       },
       "file": "user_modifiable/_release_GCC_STM32C552KET6/Pre_Include_Global.h"
     },
