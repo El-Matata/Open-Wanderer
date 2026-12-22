@@ -1,7 +1,7 @@
 {
   "disclaimer": "Do not modify this file as it is used by STM32CubeMX2 to determine what and how to update your project with new configuration",
   "version": "1.0.0",
-  "timestamp": "2026-12-22T17:57:07.197Z",
+  "timestamp": "2026-12-22T18:06:40.950Z",
   "files": [
     {
       "fileGroup": "project_file",
@@ -199,7 +199,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "987a4ec2cd1e24e81043333b904bed8932003674ec5cab618805d5ec381c8fa9"
+        "digest": "5b7b34a4d45f5719d17c9275f0f2d8873fa5a9f76ab54adfd76841205e5e8c1c"
       },
       "file": "generated/hal/STM32_HAL_Driver_codegen.cmake"
     },
@@ -207,7 +207,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "f847ab6d3471f1ae51fdacfcd41cb64588419d9c500379e81e2423ae72dbc92f"
+        "digest": "a74e9f27a798e340a915d971e649345a6f2c3c8987db0b1c090542e4956a2d92"
       },
       "file": "generated/hal/STM32_HAL_Driver_codegen.gpdsc"
     },
@@ -303,7 +303,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "eb169d3c51f961d11331eb8ac174c9235d1d8625be374b7fe8315a568b63504f"
+        "digest": "2c110ca9b1fadfa6dfc7ad114caa809655120955c2af9652c76c689d8bc2fc33"
       },
       "file": "generated/hal/mx_gpio_default.c"
     },
@@ -311,7 +311,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "4c8aad2d4b421a656d788c9d6f7918815790a827e57c68d936c4d68096cb8ca6"
+        "digest": "87c5bf13ec8ca37fa31cdf914bfa55b4dfcb4107b6c5ed1335f0a52d31a5a738"
       },
       "file": "generated/hal/mx_gpio_default.h"
     },
@@ -319,7 +319,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "61287dbe08f015ecdd6b28aa57d2a462af31894a72f0d7338a00a6331e4a674c"
+        "digest": "5dee07dd73d00bb13e28f29658416371efb288a2ae3a83aed36c71408d21f49c"
       },
       "file": "generated/hal/mx_hal_def.h"
     },
@@ -359,7 +359,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "6772e8e378de15cda3f8c8bf339f33c58a9ceed6188da682a9391ed183447905"
+        "digest": "20ccce0a74eaca04898607cf3d549b710c42c1d5044a776383a825809c8c9c1a"
       },
       "file": "generated/hal/mx_rcc.c"
     },
@@ -391,7 +391,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "73127db0b2676008c6667f9510a2e918e6ca58c532252706630252d5052acbc6"
+        "digest": "282894b851a40e2bf9bf968a97bdb8f85254b51011faa59536764c9ac83dddbc"
       },
       "file": "generated/hal/mx_spi3.c"
     },
@@ -415,7 +415,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "fed9760b7018411bbd5b72fad2d1a8dd01fbba45f6c750680653519be820ad6d"
+        "digest": "431f704c28626ca9b7e5b4b398c357fac3ca72df76d2bcb9a1a90b94edfd5713"
       },
       "file": "generated/hal/mx_system.c"
     },
@@ -426,22 +426,6 @@
         "digest": "55d83666843cdf7d1f892618a4c7d51549af42cbdd25fccd2e0e81ff987c8835"
       },
       "file": "generated/hal/mx_system.h"
-    },
-    {
-      "fileGroup": "generated",
-      "checksum": {
-        "algo": "sha256",
-        "digest": "42aa83c3d5b111d28a3f68490b555db16e1d9267244c781fee26c27dc6a3a755"
-      },
-      "file": "generated/hal/mx_tim1.c"
-    },
-    {
-      "fileGroup": "generated",
-      "checksum": {
-        "algo": "sha256",
-        "digest": "82e2806ab3e14522e7d710a0819c2338451bb551231371bcadb91160870a718a"
-      },
-      "file": "generated/hal/mx_tim1.h"
     },
     {
       "fileGroup": "generated",

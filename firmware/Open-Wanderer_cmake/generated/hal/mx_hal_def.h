@@ -39,7 +39,6 @@ extern "C" {
 #include "mx_rcc.h"
 #include "mx_spi1.h"
 #include "mx_spi3.h"
-#include "mx_tim1.h"
 #include "mx_tim6.h"
 /* Exported types ------------------------------------------------------------*/
 /* Exported constants --------------------------------------------------------*/
@@ -136,12 +135,6 @@ extern "C" {
   * @retval hal_spi_handle_t Pointer on the handle on the SPI3 instance
   */
 #define display_init mx_spi3_init
-
-  /* *************************************************************
-    TIM1: No software label has been defined for this peripheral instance
-      in the STM32CubeMX2 configuration panel.
-      As a result, no aliases are generated for mx_tim1_init
-    ************************************************************* */
 
   /* *************************************************************
     TIM6: No software label has been defined for this peripheral instance
@@ -241,12 +234,6 @@ extern "C" {
 #define display_deinit mx_spi3_deinit
 
   /* *************************************************************
-    TIM1: No software label has been defined for this peripheral instance
-      in the STM32CubeMX2 configuration panel.
-      As a result, no aliases are generated for mx_tim1_deinit
-    ************************************************************* */
-
-  /* *************************************************************
     TIM6: No software label has been defined for this peripheral instance
       in the STM32CubeMX2 configuration panel.
       As a result, no aliases are generated for mx_tim6_deinit
@@ -315,12 +302,6 @@ extern "C" {
   * @retval hal_spi_handle_t Pointer on the handle on the SPI3 instance
   */
 #define display_gethandle mx_spi3_gethandle
-
-  /* *************************************************************
-    TIM1: No software label has been defined for this peripheral instance
-      in the STM32CubeMX2 configuration panel.
-      As a result, no aliases are generated for mx_tim1_gethandle
-    ************************************************************* */
 
   /* *************************************************************
     TIM6: No software label has been defined for this peripheral instance

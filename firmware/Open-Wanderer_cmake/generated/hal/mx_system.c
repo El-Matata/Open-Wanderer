@@ -108,12 +108,6 @@ system_status_t mx_system_init(void)
     return SYSTEM_PERIPHERAL_ERROR;
   }
 
-  /** TIM1 */
-  if (mx_tim1_init() == NULL)
-  {
-    return SYSTEM_PERIPHERAL_ERROR;
-  }
-
   /** mx_tim6_init() has been generated,
     * but TIM6 is used as timebase
     * then it is initialized in stm32_hal_timebase_tim.c.

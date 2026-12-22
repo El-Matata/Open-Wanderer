@@ -69,30 +69,16 @@ system_status_t mx_gpio_default_init(void)
   /*
     GPIO pin labels :
     PA4   ---------> LORA_NSS
-    */
-  /* Configure PA4 GPIO pin in output mode */
-  gpio_config.mode            = HAL_GPIO_MODE_OUTPUT;
-  gpio_config.speed           = HAL_GPIO_SPEED_FREQ_LOW;
-  gpio_config.pull            = HAL_GPIO_PULL_NO;
-  gpio_config.output_type     = HAL_GPIO_OUTPUT_PUSHPULL;
-  gpio_config.init_state      = LORA_NSS_INIT_STATE;
-  if (HAL_GPIO_Init(LORA_NSS_PORT, LORA_NSS_PIN, &gpio_config) != HAL_OK)
-  {
-    return SYSTEM_PERIPHERAL_ERROR;
-  }
-
-  /*
-    GPIO pin labels :
     PA8   ---------> TFT_CS
     PA9   ---------> SD_CS
     */
-  /* Configure PA8, PA9 GPIO pins in output mode */
+  /* Configure PA4, PA8, PA9 GPIO pins in output mode */
   gpio_config.mode            = HAL_GPIO_MODE_OUTPUT;
   gpio_config.speed           = HAL_GPIO_SPEED_FREQ_LOW;
   gpio_config.pull            = HAL_GPIO_PULL_NO;
   gpio_config.output_type     = HAL_GPIO_OUTPUT_PUSHPULL;
-  gpio_config.init_state      = HAL_GPIO_PIN_RESET;
-  if (HAL_GPIO_Init(HAL_GPIOA, TFT_CS_PIN | SD_CS_PIN, &gpio_config) != HAL_OK)
+  gpio_config.init_state      = HAL_GPIO_PIN_SET;
+  if (HAL_GPIO_Init(HAL_GPIOA, LORA_NSS_PIN | TFT_CS_PIN | SD_CS_PIN, &gpio_config) != HAL_OK)
   {
     return SYSTEM_PERIPHERAL_ERROR;
   }

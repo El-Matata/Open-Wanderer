@@ -55,16 +55,16 @@ extern "C" {
 /* GPIO pin aliases for PA8 */
 #define TFT_CS_PORT                                     HAL_GPIOA
 #define TFT_CS_PIN                                      HAL_GPIO_PIN_8
-#define TFT_CS_INIT_STATE                               HAL_GPIO_PIN_RESET
-#define TFT_CS_ACTIVE_STATE                             HAL_GPIO_PIN_SET
-#define TFT_CS_INACTIVE_STATE                           HAL_GPIO_PIN_RESET
+#define TFT_CS_INIT_STATE                               HAL_GPIO_PIN_SET
+#define TFT_CS_ACTIVE_STATE                             HAL_GPIO_PIN_RESET
+#define TFT_CS_INACTIVE_STATE                           HAL_GPIO_PIN_SET
 
 /* GPIO pin aliases for PA9 */
 #define SD_CS_PORT                                      HAL_GPIOA
 #define SD_CS_PIN                                       HAL_GPIO_PIN_9
-#define SD_CS_INIT_STATE                                HAL_GPIO_PIN_RESET
-#define SD_CS_ACTIVE_STATE                              HAL_GPIO_PIN_SET
-#define SD_CS_INACTIVE_STATE                            HAL_GPIO_PIN_RESET
+#define SD_CS_INIT_STATE                                HAL_GPIO_PIN_SET
+#define SD_CS_ACTIVE_STATE                              HAL_GPIO_PIN_RESET
+#define SD_CS_INACTIVE_STATE                            HAL_GPIO_PIN_SET
 
 /* GPIO pin aliases for PA15(JTDI) */
 #define TFT_DC_PORT                                     HAL_GPIOA
@@ -83,9 +83,9 @@ extern "C" {
 /* GPIO pin aliases for PB15 */
 #define TFT_RST_PORT                                    HAL_GPIOB
 #define TFT_RST_PIN                                     HAL_GPIO_PIN_15
-#define TFT_RST_INIT_STATE                              HAL_GPIO_PIN_RESET
-#define TFT_RST_ACTIVE_STATE                            HAL_GPIO_PIN_SET
-#define TFT_RST_INACTIVE_STATE                          HAL_GPIO_PIN_RESET
+#define TFT_RST_INIT_STATE                              HAL_GPIO_PIN_SET
+#define TFT_RST_ACTIVE_STATE                            HAL_GPIO_PIN_RESET
+#define TFT_RST_INACTIVE_STATE                          HAL_GPIO_PIN_SET
 
 /* GPIO pin aliases for PH1-OSC_OUT(PH1) */
 #define LORA_NRST_PORT                                  HAL_GPIOH

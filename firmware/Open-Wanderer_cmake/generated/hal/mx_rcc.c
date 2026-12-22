@@ -108,10 +108,6 @@ void mx_rcc_deinit(void)
   */
 system_status_t mx_rcc_peripherals_clock_config(void)
 {
-  /* Peripherals using PCLK1 (144 MHz):
-    SPI3
-  */
-
   /* Peripherals using PCLK3 (144 MHz):
     LPTIM1
   */
@@ -127,6 +123,7 @@ system_status_t mx_rcc_peripherals_clock_config(void)
 
   /* Peripherals using HSIK (28.8 MHz):
     SPI1
+    SPI3
   */
   if (HAL_RCC_HSIK_Enable(HAL_RCC_HSIK_DIV5) != HAL_OK)
   {

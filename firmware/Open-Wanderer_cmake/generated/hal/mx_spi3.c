@@ -40,7 +40,7 @@ hal_spi_handle_t *mx_spi3_init(void)
 
   HAL_RCC_SPI3_EnableClock();
 
-  if (HAL_RCC_SPI3_SetKernelClkSource(HAL_RCC_SPI3_CLK_SRC_PCLK1) != HAL_OK)
+  if (HAL_RCC_SPI3_SetKernelClkSource(HAL_RCC_SPI3_CLK_SRC_HSIK) != HAL_OK)
   {
     return NULL;
   }
@@ -55,6 +55,11 @@ hal_spi_handle_t *mx_spi3_init(void)
   spi_config.nss_pin_management = HAL_SPI_NSS_PIN_MGMT_INTERNAL;
 
   if (HAL_SPI_SetConfig(&hSPI3, &spi_config) != HAL_OK)
+  {
+    return NULL;
+  }
+
+  if (HAL_SPI_MASTER_EnableKeepIOState(&hSPI3) != HAL_OK)
   {
     return NULL;
   }
@@ -81,6 +86,17 @@ hal_spi_handle_t *mx_spi3_init(void)
     [GPIO Pin] ------> [Signal Name]
 
        PB6     ------>   SPI3_MISO
+    **/
+  gpio_config.mode        = HAL_GPIO_MODE_ALTERNATE;
+  gpio_config.output_type = HAL_GPIO_OUTPUT_PUSHPULL;
+  gpio_config.pull        = HAL_GPIO_PULL_UP;
+  gpio_config.speed       = HAL_GPIO_SPEED_FREQ_HIGH;
+  gpio_config.alternate   = HAL_GPIO_AF_6;
+  HAL_GPIO_Init(HAL_GPIOB, HAL_GPIO_PIN_6, &gpio_config);
+
+  /**
+    [GPIO Pin] ------> [Signal Name]
+
        PB7     ------>   SPI3_SCK
     **/
   gpio_config.mode        = HAL_GPIO_MODE_ALTERNATE;
@@ -88,7 +104,7 @@ hal_spi_handle_t *mx_spi3_init(void)
   gpio_config.pull        = HAL_GPIO_PULL_NO;
   gpio_config.speed       = HAL_GPIO_SPEED_FREQ_HIGH;
   gpio_config.alternate   = HAL_GPIO_AF_6;
-  HAL_GPIO_Init(HAL_GPIOB, HAL_GPIO_PIN_6 | HAL_GPIO_PIN_7, &gpio_config);
+  HAL_GPIO_Init(HAL_GPIOB, HAL_GPIO_PIN_7, &gpio_config);
 
   return &hSPI3;
 }
