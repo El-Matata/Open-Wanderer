@@ -1,0 +1,14 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "cc35d343-8445-4d4d-b65a-b761913ea8f1")
+	(paper "A4")
+	(title_block
+		(title "OPEN WANDERER")
+		(date "2026-12-22")
+		(rev "1")
+		(company "EL MATATA")
+	)
+	(lib_symbols)
+)
