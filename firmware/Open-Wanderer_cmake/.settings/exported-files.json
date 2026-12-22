@@ -1,7 +1,7 @@
 {
   "disclaimer": "Do not modify this file as it is used by STM32CubeMX2 to determine what and how to update your project with new configuration",
   "version": "1.0.0",
-  "timestamp": "2026-12-22T18:06:40.950Z",
+  "timestamp": "2026-12-22T18:20:26.886Z",
   "files": [
     {
       "fileGroup": "project_file",
@@ -495,7 +495,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "1b6cd20c3f3fb653eff7a660c3478459f33aa844f29903b0719e8905bc7f1888"
+        "digest": "9450f48b39e56b3e8c83c0706effbc7adff49baa1da367c1d99e5c317ca000c3"
       },
       "file": "generated/middleware/FreeRTOSConfig.h"
     },
@@ -543,7 +543,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "9895ce917d9079ee4f48567d2dbc85a2ecb044f2f3c13643c175412ef4089169"
+        "digest": "63f6dafc614dd2f94e5938602083bcfb540bd1f3fbcb1651d15441695c022d5a"
       },
       "file": "generated/middleware/mx_freertos_app.c"
     },
@@ -551,7 +551,7 @@
       "fileGroup": "generated",
       "checksum": {
         "algo": "sha256",
-        "digest": "74da24316fa0b8e2b60909b39cd970b56ec5e27619bbb91905ee06ab775976a0"
+        "digest": "27664af5d48b6284bdfcc8ed30fc940fcc1ebe7e74041b76da98aac913a64853"
       },
       "file": "generated/middleware/mx_freertos_app.h"
     },

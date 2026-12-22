@@ -20,6 +20,7 @@
 #include "mx_freertos_app.h"
 
 void vcom_start(void);
+void heartbeat_start(void);
 
 /* Private typedef -----------------------------------------------------------*/
 /* Private define ------------------------------------------------------------*/
@@ -50,6 +51,7 @@ int main(void)
     if (app_usbx_init() != UX_SUCCESS) { while (1) {} }
     if (app_synctasks_init() != 0)     { while (1) {} }
     vcom_start();
+    heartbeat_start();
 
     vTaskStartScheduler();
 
