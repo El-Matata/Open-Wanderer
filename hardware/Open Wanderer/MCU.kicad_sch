@@ -2985,6 +2985,17 @@
 		)
 		(uuid "b53c710b-0456-406e-9dad-a1d976f8291e")
 	)
+	(text "Green is the weakest LED: it needs about 4 mA to look as bright\nas D3, D4 and D5, which get about 1 mA."
+		(exclude_from_sim no)
+		(at 199.39 153.035 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "bca0b8d8-a082-47b3-93c2-d58835babb55")
+	)
 	(text "MCU"
 		(exclude_from_sim no)
 		(at 107.95 17.78 0)
@@ -7827,7 +7838,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "330"
 			(at 240.03 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7860,6 +7871,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 240.03 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT330R"
 			(at 240.03 142.24 90)
 			(hide yes)
 			(show_name no)
