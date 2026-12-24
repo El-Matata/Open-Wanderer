@@ -2882,9 +2882,9 @@
 		)
 		(uuid "ddeb1b71-a6da-4a9f-b099-91082384ce23")
 	)
-	(text "PA2 high = USB plugged in: check it before starting USB.\nPA3 = half the battery voltage. Under 1.8 V (battery 3.6 V),\nstop writing to the SD card: the board turns off at 3.5 V."
+	(text "PA2 = 0.6 x VBUS\nUSB plugged in: 3.0 V (2.7 to 3.3 V)\nNo USB: 0 V\nFirmware: start USB only when high."
 		(exclude_from_sim no)
-		(at 199.39 109.855 0)
+		(at 199.39 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2892,6 +2892,17 @@
 			(justify left top)
 		)
 		(uuid "0a74f890-6dd4-453f-abc8-db4e0d9ef1a2")
+	)
+	(text "PA3 = battery voltage / 2\nBattery 4.2 V (full): 2.10 V\nBattery 3.7 V: 1.85 V\nBattery 3.6 V: 1.80 V, stop SD writes\nBattery 3.5 V: 1.75 V, board turns off\nA multimeter reads about 5% lower."
+		(exclude_from_sim no)
+		(at 238.76 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "0d7f030c-d0d9-5296-969a-0ebca97e0684")
 	)
 	(text "HEARTBEAT LED"
 		(exclude_from_sim no)
