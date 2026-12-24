@@ -373,7 +373,7 @@
 				)
 				(uuid "0fdfeb10-1c82-5498-989f-63281b128009")
 			)
-			(table_cell "D6 (amber)"
+			(table_cell "D2 (amber)"
 				(exclude_from_sim no)
 				(at 17.78 155.575 0)
 				(size 25.4 4.1275)
@@ -458,7 +458,7 @@
 				)
 				(uuid "8a0e5c15-7177-530e-be5f-56b38c466971")
 			)
-			(table_cell "Charging is paused or stopped (with D6 lit too: stopped)."
+			(table_cell "Charging is paused or stopped (with D2 lit too: stopped)."
 				(exclude_from_sim no)
 				(at 73.66 159.7025 0)
 				(size 96.52 4.1275)

@@ -2486,7 +2486,7 @@
 		(dnp no)
 		(uuid "04b388ef-c681-4582-b4f7-8b98c69cd258")
 		(property "Reference" "C10"
-			(at 189.865 93.98 0)
+			(at 189.865 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2497,7 +2497,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 189.865 96.52 0)
+			(at 189.865 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2541,6 +2541,28 @@
 			)
 		)
 		(property "MPN" "885012206071"
+			(at 186.69 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 189.865 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±10%"
 			(at 186.69 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2655,7 +2677,7 @@
 		(dnp no)
 		(uuid "30a966c3-fc5e-4780-9e61-058a0d0ad379")
 		(property "Reference" "D3"
-			(at 154.94 83.82 90)
+			(at 153.67 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2666,7 +2688,7 @@
 			)
 		)
 		(property "Value" "Blue"
-			(at 154.94 86.36 90)
+			(at 153.67 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2729,6 +2751,17 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Vf" "3.2V @20mA"
+			(at 153.67 83.82 90)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(pin "1"
@@ -3278,7 +3311,7 @@
 		(dnp no)
 		(uuid "8c70d9d7-1efd-4e5c-a32a-7f1aea1322ac")
 		(property "Reference" "R22"
-			(at 153.67 73.66 0)
+			(at 153.67 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3289,7 +3322,7 @@
 			)
 		)
 		(property "Value" "3.3k"
-			(at 153.67 76.2 0)
+			(at 153.67 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3333,6 +3366,28 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT3K30"
+			(at 151.13 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 153.67 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±1%"
 			(at 151.13 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3705,7 +3760,7 @@
 		(dnp no)
 		(uuid "c5e53ca8-6aee-4f84-ab89-9f0baab7250b")
 		(property "Reference" "R12"
-			(at 140.97 88.9 0)
+			(at 140.97 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3716,7 +3771,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 140.97 91.44 0)
+			(at 140.97 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3768,6 +3823,28 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 140.97 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 140.97 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "1"
@@ -3874,7 +3951,7 @@
 		(dnp no)
 		(uuid "f84487d5-6676-46f3-a272-f654b6e19268")
 		(property "Reference" "R11"
-			(at 128.27 88.9 0)
+			(at 128.27 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3885,7 +3962,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 128.27 91.44 0)
+			(at 128.27 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3937,6 +4014,28 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 128.27 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 128.27 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "1"

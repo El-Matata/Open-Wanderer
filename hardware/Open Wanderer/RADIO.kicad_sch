@@ -1480,7 +1480,7 @@
 		(dnp no)
 		(uuid "2df67fd5-46cd-414d-959a-14e6c289182f")
 		(property "Reference" "R13"
-			(at 114.3 83.82 0)
+			(at 114.3 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1491,7 +1491,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 114.3 86.36 0)
+			(at 114.3 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1535,6 +1535,28 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT10K0"
+			(at 111.76 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 114.3 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±1%"
 			(at 111.76 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1624,6 +1646,16 @@
 				)
 			)
 		)
+		(property "Power" "0.1W"
+			(at 118.11 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a742b285-012c-4df1-a0ca-9e6c2b906f38")
 		)
@@ -1651,7 +1683,7 @@
 		(dnp no)
 		(uuid "586a0e44-f7ce-4151-868b-e75f18016818")
 		(property "Reference" "C11"
-			(at 179.705 76.2 0)
+			(at 179.705 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1662,7 +1694,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 179.705 78.74 0)
+			(at 179.705 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1706,6 +1738,28 @@
 			)
 		)
 		(property "MPN" "885012206071"
+			(at 176.53 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 179.705 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±10%"
 			(at 176.53 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -1939,6 +1993,38 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 179.07 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT1K00"
+			(at 179.07 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 179.07 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±1%"
 			(at 179.07 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -2253,7 +2339,7 @@
 		(dnp no)
 		(uuid "d683eb2b-f6e5-4935-b7dc-0fa90bc8d49a")
 		(property "Reference" "C12"
-			(at 196.215 76.2 0)
+			(at 196.215 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2264,7 +2350,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 196.215 78.74 0)
+			(at 196.215 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2308,6 +2394,28 @@
 			)
 		)
 		(property "MPN" "GRM21BR61E106MA73L"
+			(at 193.04 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 196.215 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±20%"
 			(at 193.04 77.47 0)
 			(hide yes)
 			(show_name no)

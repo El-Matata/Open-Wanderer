@@ -11,7 +11,7 @@
 		(company "EL MATATA")
 	)
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x03"
+		(symbol "Connector_Generic_MountingPin:Conn_01x03_MountingPin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -31,14 +31,15 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x03"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_01x03_MountingPin"
+				(at 1.27 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" ""
@@ -63,7 +64,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connectable mounting pin connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -85,7 +86,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -96,7 +97,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x03_1_1"
+			(symbol "Conn_01x03_MountingPin_1_1"
 				(rectangle
 					(start -1.27 3.81)
 					(end 1.27 -3.81)
@@ -139,6 +140,26 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -4.572) (xy 1.016 -4.572)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Mounting"
+					(at 0 -4.191 0)
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
 					)
 				)
 				(pin passive line
@@ -188,6 +209,24 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.048)
+					(name "MountPin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2016,7 +2055,7 @@
 		)
 		(uuid "f4568a35-5ffc-5318-9925-5633ba15b36a")
 	)
-	(text "NTC (sensor)"
+	(text "NTC (yellow)"
 		(exclude_from_sim no)
 		(at 175.895 81.28 0)
 		(effects
@@ -2039,7 +2078,7 @@
 		)
 		(uuid "22c83a2c-23b5-5235-a4ed-6824a81411e8")
 	)
-	(text "1. Find + and - with a multimeter. A reversed battery destroys U5.\n2. NTC wire to -: about 10k at 25 C, less when warm. If it does not\n    change, tape a 10k NTC (B25/85 = 3435 K) to the battery instead.\n3. Measure the connector, then set the footprint and pin order of J4."
+	(text "LIP1708 battery: red = +, yellow = 10k NTC, black = - (from its label).\n1. Check with a multimeter that + arrives on J4 pin 3. A reversed\n    battery destroys U5.\n2. Yellow to black: about 10k at 25 C, less when warm. If it does not\n    change, tape a 10k NTC (B25/85 = 3435 K) to the battery instead."
 		(exclude_from_sim no)
 		(at 177.8 111.76 0)
 		(effects
@@ -2050,7 +2089,7 @@
 		)
 		(uuid "2b8db6bd-d0d6-51c0-a910-5a352dea8cbf")
 	)
-	(text "Battery -"
+	(text "- (black)"
 		(exclude_from_sim no)
 		(at 175.895 83.82 0)
 		(effects
@@ -2072,7 +2111,7 @@
 		)
 		(uuid "3ca0f04c-c97e-5144-80f3-15392fc0b3ef")
 	)
-	(text "J4 has no footprint yet: measure the\nbattery connector and its wire order first."
+	(text "J4: JST ZH, 1.5 mm, 1 A. Known from photos:\ncheck the real plug before ordering the PCB."
 		(exclude_from_sim no)
 		(at 142.24 95.25 0)
 		(effects
@@ -2117,7 +2156,7 @@
 		)
 		(uuid "6ef04698-53dd-501e-90fe-3607f560e920")
 	)
-	(text "Battery +"
+	(text "+ (red)"
 		(exclude_from_sim no)
 		(at 175.895 78.74 0)
 		(effects
@@ -2219,7 +2258,7 @@
 		)
 		(uuid "bf3dd590-696f-5a05-886a-270cc6ef1801")
 	)
-	(text "C19, C20 and C21 right next to U5, C22 next to U6.\nU5 makes up to 0.9 W while charging: GND vias under its pad, wide copper.\nSW3 on the board edge, with OFF printed on the pin 1 side.\nIf SW3 is replaced, keep gold contacts: it carries only 40 uA."
+	(text "C19, C20 and C21 right next to U5, C22 next to U6.\nU5 makes up to 0.9 W while charging: GND vias under its pad, wide copper.\nSW3 on the board edge, with OFF printed on the pin 1 side.\nIf SW3 is replaced, keep gold contacts: it carries only 40 uA.\nJ4's plug has no latch: fix the battery so that it cannot pull on it."
 		(exclude_from_sim no)
 		(at 177.8 147.32 0)
 		(effects
@@ -2242,7 +2281,7 @@
 		)
 		(uuid "ddb7e9d7-9c19-5e4b-b117-25f2f9db5c46")
 	)
-	(text "D6 lit: charging.\nD4 lit: paused or stopped.\nSee \"What the LEDs say\"."
+	(text "D2 lit: charging.\nD4 lit: paused or stopped.\nSee \"What the LEDs say\"."
 		(exclude_from_sim no)
 		(at 154.94 41.91 0)
 		(effects
@@ -2493,6 +2532,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 71.12) (xy 180.34 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "837d2782-fcb2-5511-989a-8239d4116adc")
+	)
+	(wire
+		(pts
 			(xy 93.98 88.9) (xy 91.44 88.9)
 		)
 		(stroke
@@ -2540,6 +2589,16 @@
 			(type default)
 		)
 		(uuid "bc756bea-83c4-5ee4-86b3-8406d2c37b57")
+	)
+	(wire
+		(pts
+			(xy 172.72 73.66) (xy 172.72 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bddab318-33b1-5d87-b7e7-8fa6606238c0")
 	)
 	(wire
 		(pts
@@ -3006,7 +3065,7 @@
 		(row_heights 4.1275 4.1275 4.1275 4.1275 4.1275 4.1275)
 		(uuid "444188ff-d4ef-5527-b8bb-2e009460da79")
 		(cells
-			(table_cell "D6 (amber)"
+			(table_cell "D2 (amber)"
 				(exclude_from_sim no)
 				(at 17.78 144.78 0)
 				(size 20.32 4.1275)
@@ -3196,7 +3255,7 @@
 				)
 				(uuid "bdd44f06-b088-543d-9b21-c0b986b8ee7c")
 			)
-			(table_cell "Paused: battery unplugged, or too cold (under 2 C) or too hot (over 60 C). Restarts by itself."
+			(table_cell "Paused: battery unplugged, too cold (under 2 to 5 C) or too hot (over 55 to 60 C). Restarts by itself."
 				(exclude_from_sim no)
 				(at 58.42 157.1625 0)
 				(size 111.76 4.1275)
@@ -3631,7 +3690,7 @@
 		(dnp no)
 		(uuid "0f809359-281d-5a59-bfeb-79c9ce7074c1")
 		(property "Reference" "R23"
-			(at 144.78 40.64 0)
+			(at 144.78 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3642,7 +3701,7 @@
 			)
 		)
 		(property "Value" "2.7k"
-			(at 144.78 43.18 0)
+			(at 144.78 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3686,6 +3745,28 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT2K70"
+			(at 142.24 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 144.78 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±1%"
 			(at 142.24 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3882,6 +3963,83 @@
 			(project "Open Wanderer"
 				(path "/0b822ad2-8719-4cf8-b5f6-ec7440b0dc6a/bfe981bf-d0f6-5992-9a41-c29328eb838f"
 					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 180.34 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ef369a7-eb6c-567e-b171-c2b9d1c74a14")
+		(property "Reference" "#PWR070"
+			(at 180.34 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 180.34 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 180.34 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 180.34 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47c1ac7d-583c-570f-8d10-74dde8c4816c")
+		)
+		(instances
+			(project "Open Wanderer"
+				(path "/0b822ad2-8719-4cf8-b5f6-ec7440b0dc6a/bfe981bf-d0f6-5992-9a41-c29328eb838f"
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -4130,7 +4288,7 @@
 		(dnp no)
 		(uuid "3b1cf9b2-e677-5ab0-91e5-c6a9d0c2f967")
 		(property "Reference" "C20"
-			(at 130.175 66.04 0)
+			(at 130.175 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4141,7 +4299,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 130.175 68.58 0)
+			(at 130.175 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4195,6 +4353,28 @@
 				)
 			)
 		)
+		(property "Voltage" "25V"
+			(at 130.175 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±20%"
+			(at 127 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3220b727-ee5b-57bd-9498-3572ee0f050c")
 		)
@@ -4222,7 +4402,7 @@
 		(dnp no)
 		(uuid "45150940-697f-563d-9c0f-968e180ab914")
 		(property "Reference" "R25"
-			(at 38.1 76.2 0)
+			(at 38.1 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4233,7 +4413,7 @@
 			)
 		)
 		(property "Value" "18k"
-			(at 38.1 78.74 0)
+			(at 38.1 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4285,6 +4465,28 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 38.1 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 43.815 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "1"
@@ -4568,8 +4770,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5abe40d9-9416-5e11-8970-0d55ce6caedd")
-		(property "Reference" "R27"
-			(at 124.46 40.64 0)
+		(property "Reference" "R19"
+			(at 124.46 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4580,7 +4782,7 @@
 			)
 		)
 		(property "Value" "2.7k"
-			(at 124.46 43.18 0)
+			(at 124.46 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4634,6 +4836,28 @@
 				)
 			)
 		)
+		(property "Power" "0.1W"
+			(at 124.46 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 121.92 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "afd67798-8bc8-53e3-a0c0-1801f2562424")
 		)
@@ -4643,7 +4867,7 @@
 		(instances
 			(project "Open Wanderer"
 				(path "/0b822ad2-8719-4cf8-b5f6-ec7440b0dc6a/bfe981bf-d0f6-5992-9a41-c29328eb838f"
-					(reference "R27")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -4738,7 +4962,7 @@
 		(dnp no)
 		(uuid "6999f0ab-477a-520b-b2ea-aa091b388ec9")
 		(property "Reference" "C21"
-			(at 130.175 81.28 0)
+			(at 130.175 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4749,7 +4973,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 130.175 83.82 0)
+			(at 130.175 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4803,6 +5027,28 @@
 				)
 			)
 		)
+		(property "Voltage" "25V"
+			(at 130.175 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±20%"
+			(at 127 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dc84443c-f6db-5c09-91e9-41c8c5401835")
 		)
@@ -4819,8 +5065,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
+		(lib_id "Connector_Generic_MountingPin:Conn_01x03_MountingPin")
 		(at 172.72 81.28 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4830,7 +5077,7 @@
 		(dnp no)
 		(uuid "6d5ce42c-2f43-5270-8333-7aa44cb8b486")
 		(property "Reference" "J4"
-			(at 172.72 73.66 0)
+			(at 165.1 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4840,7 +5087,7 @@
 			)
 		)
 		(property "Value" "Battery"
-			(at 172.72 76.2 0)
+			(at 165.1 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4849,7 +5096,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_ZH_S3B-ZR-SM4A-TF_1x03-1MP_P1.50mm_Horizontal"
 			(at 172.72 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4860,7 +5107,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eZH.pdf"
 			(at 172.72 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4871,7 +5118,18 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 172.72 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "S3B-ZR-SM4A-TF"
 			(at 172.72 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4890,6 +5148,9 @@
 		)
 		(pin "3"
 			(uuid "c04866ae-5d84-509d-8e42-0a2f52a2b912")
+		)
+		(pin "MP"
+			(uuid "6d3691f3-8f42-515a-8ac7-b8b9945a9e77")
 		)
 		(instances
 			(project "Open Wanderer"
@@ -5143,7 +5404,7 @@
 		(dnp no)
 		(uuid "81d97f8c-9369-5fbe-a159-99b79ab28584")
 		(property "Reference" "D4"
-			(at 146.05 50.8 90)
+			(at 144.78 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5154,7 +5415,7 @@
 			)
 		)
 		(property "Value" "Red"
-			(at 146.05 53.34 90)
+			(at 144.78 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5217,6 +5478,17 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Vf" "2.0V @20mA"
+			(at 144.78 50.8 90)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(pin "1"
@@ -5399,8 +5671,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac0cb3be-3407-5408-bfe0-9e2679c176c8")
-		(property "Reference" "D6"
-			(at 125.73 50.8 90)
+		(property "Reference" "D2"
+			(at 124.46 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5411,7 +5683,7 @@
 			)
 		)
 		(property "Value" "Amber"
-			(at 125.73 53.34 90)
+			(at 124.46 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5476,6 +5748,17 @@
 				)
 			)
 		)
+		(property "Vf" "2.0V @20mA"
+			(at 124.46 50.8 90)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(pin "1"
 			(uuid "d2d35184-b3c1-5437-83f3-f494cee6d9d3")
 		)
@@ -5485,7 +5768,7 @@
 		(instances
 			(project "Open Wanderer"
 				(path "/0b822ad2-8719-4cf8-b5f6-ec7440b0dc6a/bfe981bf-d0f6-5992-9a41-c29328eb838f"
-					(reference "D6")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -5580,7 +5863,7 @@
 		(dnp no)
 		(uuid "ce04ae31-1cec-5af0-a160-602a74b9f9b0")
 		(property "Reference" "C19"
-			(at 43.815 58.42 0)
+			(at 43.815 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5591,7 +5874,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 43.815 60.96 0)
+			(at 43.815 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5635,6 +5918,28 @@
 			)
 		)
 		(property "MPN" "CL10A105KA8NNNC"
+			(at 40.64 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 43.815 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±10%"
 			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5868,7 +6173,7 @@
 		(dnp no)
 		(uuid "df32336d-d128-5288-bc87-d39ea88d3063")
 		(property "Reference" "C22"
-			(at 272.415 38.1 0)
+			(at 272.415 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5879,7 +6184,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 272.415 40.64 0)
+			(at 272.415 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5923,6 +6228,28 @@
 			)
 		)
 		(property "MPN" "885012206071"
+			(at 269.24 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 272.415 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±10%"
 			(at 269.24 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6114,7 +6441,7 @@
 		(dnp no)
 		(uuid "f245d7ff-169b-55ea-b9d5-5f03c6330da9")
 		(property "Reference" "R26"
-			(at 68.58 81.28 0)
+			(at 68.58 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6125,7 +6452,7 @@
 			)
 		)
 		(property "Value" "604"
-			(at 68.58 83.82 0)
+			(at 68.58 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6179,6 +6506,28 @@
 				)
 			)
 		)
+		(property "Power" "0.1W"
+			(at 68.58 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 74.295 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "1"
 			(uuid "e38408c1-6446-51a6-97d1-b87f2621eb62")
 		)
@@ -6206,7 +6555,7 @@
 		(dnp no)
 		(uuid "f759a671-dc0b-5130-8bcc-cdc0ecea2595")
 		(property "Reference" "C23"
-			(at 229.235 58.42 0)
+			(at 229.235 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6217,7 +6566,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 229.235 60.96 0)
+			(at 229.235 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6269,6 +6618,28 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 229.235 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 233.68 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "1"

@@ -1498,7 +1498,7 @@
 		(dnp no)
 		(uuid "60231ed4-f170-4f0b-a755-868c0d1a2dd4")
 		(property "Reference" "R16"
-			(at 81.28 81.28 0)
+			(at 81.28 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1509,7 +1509,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 81.28 83.82 0)
+			(at 81.28 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1563,6 +1563,28 @@
 				)
 			)
 		)
+		(property "Power" "0.1W"
+			(at 81.28 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 78.74 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "554cab36-f004-4416-9216-b14aea80b1f1")
 		)
@@ -1590,7 +1612,7 @@
 		(dnp no)
 		(uuid "6cd5934e-f430-4174-892a-ee184f8e4f8f")
 		(property "Reference" "R24"
-			(at 124.46 73.66 0)
+			(at 124.46 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1601,7 +1623,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 124.46 76.2 0)
+			(at 124.46 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1645,6 +1667,28 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT1K00"
+			(at 121.92 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 124.46 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±1%"
 			(at 121.92 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1799,7 +1843,7 @@
 		(dnp no)
 		(uuid "8bdf4111-f8d7-44d1-acf1-0c9063f19ae0")
 		(property "Reference" "R17"
-			(at 106.68 81.28 0)
+			(at 106.68 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1810,7 +1854,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 106.68 83.82 0)
+			(at 106.68 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1854,6 +1898,28 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT10K0"
+			(at 104.14 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W"
+			(at 106.68 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "±1%"
 			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2122,7 +2188,7 @@
 		(dnp no)
 		(uuid "e5cefb4a-6d07-4bc5-881e-aec6f2775d0b")
 		(property "Reference" "D5"
-			(at 125.73 83.82 90)
+			(at 124.46 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2133,7 +2199,7 @@
 			)
 		)
 		(property "Value" "Yellow"
-			(at 125.73 86.36 90)
+			(at 124.46 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2196,6 +2262,17 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Vf" "2.0V @20mA"
+			(at 124.46 83.82 90)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(pin "1"
