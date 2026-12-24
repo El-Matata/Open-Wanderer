@@ -11,6 +11,41 @@
 		(company "EL MATATA")
 	)
 	(lib_symbols)
+	(rectangle
+		(start 15.24 132.08)
+		(end 172.72 175.26)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a4bb5c27-a008-5ec1-865e-0ada84aeed0d")
+	)
+	(text "USB 5 V > Charger > VSYS > POWER > 3.3 V > everything else. VSYS is 4.5 V on USB, otherwise the battery voltage.\nBUCK_EN low turns the 3.3 V off: battery down to 3.5 V, or switch SW3 on OFF. Details on the Charger page."
+		(exclude_from_sim no)
+		(at 17.78 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "6da2f9b4-83a6-5dd6-8eb0-d8cc12c4f702")
+	)
+	(text "HOW THE BOARD WORKS"
+		(exclude_from_sim no)
+		(at 17.78 134.62 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "80e607c6-ec28-5932-bb97-e03d19f0ad56")
+	)
 	(wire
 		(pts
 			(xy 177.8 106.68) (xy 203.2 106.68)
@@ -53,6 +88,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 106.68) (xy 109.22 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ed49b40-1d64-52ce-ac38-b8127ddd4783")
+	)
+	(wire
+		(pts
 			(xy 177.8 104.14) (xy 203.2 104.14)
 		)
 		(stroke
@@ -70,6 +115,16 @@
 			(type default)
 		)
 		(uuid "5f44fd6f-5fa1-4e44-99da-d5ef8a11ac5a")
+	)
+	(wire
+		(pts
+			(xy 109.22 81.28) (xy 101.6 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b5da347-d6e1-5b76-a310-8f9b8d851774")
 	)
 	(wire
 		(pts
@@ -133,6 +188,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 106.68) (xy 109.22 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adf284bc-39fe-5926-999e-c72b961cec20")
+	)
+	(wire
+		(pts
 			(xy 177.8 96.52) (xy 203.2 96.52)
 		)
 		(stroke
@@ -180,6 +245,339 @@
 			(type default)
 		)
 		(uuid "ff6426c9-13c4-452e-86f9-c3d6d01fea24")
+	)
+	(table
+		(column_count 3)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 25.4 30.48 96.52)
+		(row_heights 4.1275 4.1275 4.1275 4.1275 4.1275 4.1275)
+		(uuid "8e768b34-ba73-5b36-b16f-4c0f7562607d")
+		(cells
+			(table_cell "LED"
+				(exclude_from_sim no)
+				(at 17.78 147.32 0)
+				(size 25.4 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "64512351-ea68-5cc9-8f8c-92573279c9c0")
+			)
+			(table_cell "Page"
+				(exclude_from_sim no)
+				(at 43.18 147.32 0)
+				(size 30.48 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "d348a65d-919f-5b0d-9316-4e3da7521f66")
+			)
+			(table_cell "Meaning when lit"
+				(exclude_from_sim no)
+				(at 73.66 147.32 0)
+				(size 96.52 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(bold yes)
+					)
+					(justify left top)
+				)
+				(uuid "a8699366-d010-52aa-be9d-551bfd82fd83")
+			)
+			(table_cell "D3 (blue)"
+				(exclude_from_sim no)
+				(at 17.78 151.4475 0)
+				(size 25.4 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "17e1bfab-618a-547a-b124-320faa382e0c")
+			)
+			(table_cell "USB"
+				(exclude_from_sim no)
+				(at 43.18 151.4475 0)
+				(size 30.48 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "3536b06e-dd12-5a32-b3aa-de173147236d")
+			)
+			(table_cell "USB gives 5 V."
+				(exclude_from_sim no)
+				(at 73.66 151.4475 0)
+				(size 96.52 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "0fdfeb10-1c82-5498-989f-63281b128009")
+			)
+			(table_cell "D6 (amber)"
+				(exclude_from_sim no)
+				(at 17.78 155.575 0)
+				(size 25.4 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "1ecc764a-010a-5456-8851-bce226cae288")
+			)
+			(table_cell "Charger"
+				(exclude_from_sim no)
+				(at 43.18 155.575 0)
+				(size 30.48 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "c018aebf-9dc2-58a8-863d-1e5448c2dc7b")
+			)
+			(table_cell "The battery is charging."
+				(exclude_from_sim no)
+				(at 73.66 155.575 0)
+				(size 96.52 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "040f6201-e7a4-5967-97f0-da04cce912a2")
+			)
+			(table_cell "D4 (red)"
+				(exclude_from_sim no)
+				(at 17.78 159.7025 0)
+				(size 25.4 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "bf946888-425d-5125-b375-27db8ed931b5")
+			)
+			(table_cell "Charger"
+				(exclude_from_sim no)
+				(at 43.18 159.7025 0)
+				(size 30.48 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "8a0e5c15-7177-530e-be5f-56b38c466971")
+			)
+			(table_cell "Charging is paused or stopped (with D6 lit too: stopped)."
+				(exclude_from_sim no)
+				(at 73.66 159.7025 0)
+				(size 96.52 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "167cf25a-e91b-5d21-a34d-6e2b3b75fe03")
+			)
+			(table_cell "D1 (green)"
+				(exclude_from_sim no)
+				(at 17.78 163.83 0)
+				(size 25.4 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "c76675c2-f976-5e9b-88bf-fb1171b12c37")
+			)
+			(table_cell "MCU"
+				(exclude_from_sim no)
+				(at 43.18 163.83 0)
+				(size 30.48 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "3f5be2b4-ffd2-556f-b022-39f8ad27aaea")
+			)
+			(table_cell "Blinks while the firmware runs. It is also the sign that the 3.3 V works."
+				(exclude_from_sim no)
+				(at 73.66 163.83 0)
+				(size 96.52 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "1115b2df-f037-58dc-95d8-2a49ffdee08f")
+			)
+			(table_cell "D5 (yellow)"
+				(exclude_from_sim no)
+				(at 17.78 167.9575 0)
+				(size 25.4 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "7587a641-8173-5a31-99e4-944929e3ba2f")
+			)
+			(table_cell "DISPLAY-SD"
+				(exclude_from_sim no)
+				(at 43.18 167.9575 0)
+				(size 30.48 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "4c68ab66-113a-5c94-9138-c7a27ffddebf")
+			)
+			(table_cell "The SD card is in use."
+				(exclude_from_sim no)
+				(at 73.66 167.9575 0)
+				(size 96.52 4.1275)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "73493ba3-180f-5b5c-8bcb-7d3221bc5c3b")
+			)
+		)
 	)
 	(sheet
 		(at 76.2 50.8)
@@ -617,10 +1015,76 @@
 				(justify left top)
 			)
 		)
+		(pin "BUCK_EN" input
+			(at 101.6 81.28 0)
+			(uuid "2fc9402f-ab20-50e9-a764-826f406d4032")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "Open Wanderer"
 				(path "/0b822ad2-8719-4cf8-b5f6-ec7440b0dc6a"
 					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 76.2 101.6)
+		(size 25.4 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bfe981bf-d0f6-5992-9a41-c29328eb838f")
+		(property "Sheetname" "Charger"
+			(at 76.2 100.8884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Charger.kicad_sch"
+			(at 76.2 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BUCK_EN" output
+			(at 101.6 106.68 0)
+			(uuid "a581e12d-59f8-5dbc-9347-623cd5214521")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Open Wanderer"
+				(path "/0b822ad2-8719-4cf8-b5f6-ec7440b0dc6a"
+					(page "7")
 				)
 			)
 		)
@@ -756,5 +1220,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )

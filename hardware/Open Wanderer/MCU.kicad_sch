@@ -2882,7 +2882,7 @@
 		)
 		(uuid "ddeb1b71-a6da-4a9f-b099-91082384ce23")
 	)
-	(text "Crossed out = do not fit. Only the resistors to GND are fitted,\nso PA2 and PA3 do not float. Fit the rest with the battery."
+	(text "PA2 high = USB plugged in: check it before starting USB.\nPA3 = half the battery voltage. Under 1.8 V (battery 3.6 V),\nstop writing to the SD card: the board turns off at 3.5 V."
 		(exclude_from_sim no)
 		(at 199.39 109.855 0)
 		(effects
@@ -2915,7 +2915,7 @@
 		)
 		(uuid "1a162b74-b0f2-40a3-aac9-092e98b78501")
 	)
-	(text "BATTERY SENSE (PARKED)"
+	(text "USB AND BATTERY SENSE"
 		(exclude_from_sim no)
 		(at 199.39 60.96 0)
 		(effects
@@ -2994,7 +2994,7 @@
 		)
 		(uuid "b53c710b-0456-406e-9dad-a1d976f8291e")
 	)
-	(text "Green is the weakest LED: it needs about 4 mA to look as bright\nas D3, D4 and D5, which get about 1 mA."
+	(text "Green is the weakest LED: it needs about 4 mA to look as bright\nas the other LEDs, which get about 1 mA."
 		(exclude_from_sim no)
 		(at 199.39 153.035 0)
 		(effects
@@ -4953,6 +4953,17 @@
 				)
 			)
 		)
+		(property "MPN" "RMCF0603FT1M00"
+			(at 245.11 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3d460fe8-0203-40da-b3fb-9236a8d26b2b")
 		)
@@ -4977,7 +4988,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "40384307-ead0-4b86-aec7-6f61cc5ff0c3")
 		(property "Reference" "R9"
 			(at 247.65 76.2 0)
@@ -5024,6 +5035,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 245.11 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT1M00"
 			(at 245.11 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -7219,7 +7241,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "ad28f679-5e62-4d59-bd4c-c4754c7ef3d5")
 		(property "Reference" "C9"
 			(at 263.525 86.36 0)
@@ -7788,7 +7810,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "ed19cdfb-119b-44f2-bf10-f339933745dd")
 		(property "Reference" "R6"
 			(at 209.55 76.2 0)
@@ -7835,6 +7857,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 207.01 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT100K"
 			(at 207.01 77.47 0)
 			(hide yes)
 			(show_name no)
