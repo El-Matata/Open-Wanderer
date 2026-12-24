@@ -1646,6 +1646,17 @@
 				)
 			)
 		)
+		(property "MPN" "RMCF0603ZT0R00"
+			(at 118.11 106.68 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Power" "0.1W"
 			(at 118.11 111.76 90)
 			(show_name no)

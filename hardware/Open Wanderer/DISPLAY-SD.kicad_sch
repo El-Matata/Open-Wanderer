@@ -1745,7 +1745,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x11_P2.54mm_Vertical"
+		(property "Footprint" "MCL_Display:Adafruit_3533_TFT_0.96in_160x80"
 			(at 182.88 92.71 0)
 			(hide yes)
 			(show_name no)
